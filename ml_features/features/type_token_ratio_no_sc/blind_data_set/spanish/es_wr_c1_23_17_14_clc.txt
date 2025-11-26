@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/spanish/es_wr_c1_23_17_14_clc.txt
+Number of Types:      118
+Number of Tokens:      261
+Type/Token Ratio: 0.452107

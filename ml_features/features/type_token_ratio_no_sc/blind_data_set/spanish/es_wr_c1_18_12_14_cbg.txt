@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/spanish/es_wr_c1_18_12_14_cbg.txt
+Number of Types:      104
+Number of Tokens:      188
+Type/Token Ratio: 0.553191

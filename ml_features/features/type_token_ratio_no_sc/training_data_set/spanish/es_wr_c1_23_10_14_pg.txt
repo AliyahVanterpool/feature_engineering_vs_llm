@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_23_10_14_pg.txt
+Number of Types:      123
+Number of Tokens:      255
+Type/Token Ratio: 0.482353

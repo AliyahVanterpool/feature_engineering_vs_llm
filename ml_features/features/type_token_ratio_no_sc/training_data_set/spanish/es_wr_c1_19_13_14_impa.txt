@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_19_13_14_impa.txt
+Number of Types:       66
+Number of Tokens:      107
+Type/Token Ratio: 0.616822

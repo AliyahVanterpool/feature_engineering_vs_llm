@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_14_14_eag.txt
+Number of Types:      150
+Number of Tokens:      328
+Type/Token Ratio: 0.457317

@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_25_15_14_aem.txt
+Number of Types:       95
+Number of Tokens:      170
+Type/Token Ratio: 0.558824

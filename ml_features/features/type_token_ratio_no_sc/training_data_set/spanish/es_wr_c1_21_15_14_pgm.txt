@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_15_14_pgm.txt
+Number of Types:       85
+Number of Tokens:      175
+Type/Token Ratio: 0.485714

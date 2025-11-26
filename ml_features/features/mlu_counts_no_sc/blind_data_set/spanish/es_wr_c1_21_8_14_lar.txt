@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/spanish/es_wr_c1_21_8_14_lar.txt
+Number of Utterances:        9
+Number of Tokens:      258
+Mean Length of Utterance (MLU): 28.6667

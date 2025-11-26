@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/german/de_wr_c1_18_11_14_jj.txt
+Number of Utterances:       20
+Number of Tokens:      323
+Mean Length of Utterance (MLU): 16.15

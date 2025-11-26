@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_24_16_14_ilb.txt
+Number of Types:      115
+Number of Tokens:      232
+Type/Token Ratio: 0.49569

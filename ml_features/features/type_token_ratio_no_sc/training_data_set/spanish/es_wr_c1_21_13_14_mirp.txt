@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_13_14_mirp.txt
+Number of Types:      131
+Number of Tokens:      271
+Type/Token Ratio: 0.483395

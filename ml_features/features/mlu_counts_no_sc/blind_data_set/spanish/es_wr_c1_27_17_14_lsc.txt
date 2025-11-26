@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/spanish/es_wr_c1_27_17_14_lsc.txt
+Number of Utterances:       10
+Number of Tokens:      204
+Mean Length of Utterance (MLU): 20.4

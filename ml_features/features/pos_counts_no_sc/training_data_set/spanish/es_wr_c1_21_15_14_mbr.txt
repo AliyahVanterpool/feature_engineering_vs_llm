@@ -1,0 +1,15 @@
+   1 ADJ
+  21 ADP
+  12 ADV
+   7 AUX
+  26 CCONJ
+  31 DET
+   1 INTJ
+  47 NOUN
+   1 NUM
+  10 PART
+  46 PRON
+   7 PROPN
+  14 PUNCT
+   3 SCONJ
+  63 VERB

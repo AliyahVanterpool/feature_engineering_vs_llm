@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_19_9_14_vmfv.txt
+Number of Types:       82
+Number of Tokens:      135
+Type/Token Ratio: 0.607407

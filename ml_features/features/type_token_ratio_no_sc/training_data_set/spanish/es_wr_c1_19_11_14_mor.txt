@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_19_11_14_mor.txt
+Number of Types:      159
+Number of Tokens:      384
+Type/Token Ratio: 0.414062

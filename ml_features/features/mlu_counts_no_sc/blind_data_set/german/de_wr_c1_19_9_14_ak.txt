@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/german/de_wr_c1_19_9_14_ak.txt
+Number of Utterances:       11
+Number of Tokens:      248
+Mean Length of Utterance (MLU): 22.5455

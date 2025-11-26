@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_23_17_14_mtr.txt
+Number of Types:      128
+Number of Tokens:      304
+Type/Token Ratio: 0.421053

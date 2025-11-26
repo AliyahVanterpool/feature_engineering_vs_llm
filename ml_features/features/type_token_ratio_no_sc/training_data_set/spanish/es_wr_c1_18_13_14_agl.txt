@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_18_13_14_agl.txt
+Number of Types:      128
+Number of Tokens:      288
+Type/Token Ratio: 0.444444

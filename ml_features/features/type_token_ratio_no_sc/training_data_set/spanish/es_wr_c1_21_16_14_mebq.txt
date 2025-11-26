@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_16_14_mebq.txt
+Number of Types:      124
+Number of Tokens:      315
+Type/Token Ratio: 0.393651

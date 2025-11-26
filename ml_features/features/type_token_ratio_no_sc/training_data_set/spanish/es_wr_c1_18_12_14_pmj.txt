@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_18_12_14_pmj.txt
+Number of Types:      100
+Number of Tokens:      157
+Type/Token Ratio: 0.636943

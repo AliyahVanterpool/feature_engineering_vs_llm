@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_19_14_ego.txt
+Number of Types:      134
+Number of Tokens:      263
+Type/Token Ratio: 0.509506

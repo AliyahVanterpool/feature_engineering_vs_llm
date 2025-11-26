@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/german/de_wr_c1_19_9_14_ak.txt
+Number of Types:      134
+Number of Tokens:      248
+Type/Token Ratio: 0.540323

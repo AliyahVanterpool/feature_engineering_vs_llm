@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_16_14_mgp.txt
+Number of Types:       81
+Number of Tokens:      160
+Type/Token Ratio: 0.50625

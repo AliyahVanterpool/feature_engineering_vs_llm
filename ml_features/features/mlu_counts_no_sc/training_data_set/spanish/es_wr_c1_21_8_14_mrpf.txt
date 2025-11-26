@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_8_14_mrpf.txt
+Number of Utterances:       10
+Number of Tokens:      156
+Mean Length of Utterance (MLU): 15.6

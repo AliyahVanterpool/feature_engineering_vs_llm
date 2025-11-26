@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_24_14_14_ihm.txt
+Number of Types:      125
+Number of Tokens:      301
+Type/Token Ratio: 0.415282

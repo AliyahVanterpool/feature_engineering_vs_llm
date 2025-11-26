@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/spanish/es_wr_c1_21_8_14_lar.txt
+Number of Types:      116
+Number of Tokens:      258
+Type/Token Ratio: 0.449612

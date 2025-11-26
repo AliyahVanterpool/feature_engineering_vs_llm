@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/german/de_wr_c1_23_16_14_mgh.txt
+Number of Types:      138
+Number of Tokens:      265
+Type/Token Ratio: 0.520755

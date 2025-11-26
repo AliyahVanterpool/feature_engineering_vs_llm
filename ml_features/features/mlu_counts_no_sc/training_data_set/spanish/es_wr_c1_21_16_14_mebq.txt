@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_21_16_14_mebq.txt
+Number of Utterances:       20
+Number of Tokens:      315
+Mean Length of Utterance (MLU): 15.75

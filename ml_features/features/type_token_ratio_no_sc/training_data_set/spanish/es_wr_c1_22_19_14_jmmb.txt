@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_22_19_14_jmmb.txt
+Number of Types:      126
+Number of Tokens:      244
+Type/Token Ratio: 0.516393

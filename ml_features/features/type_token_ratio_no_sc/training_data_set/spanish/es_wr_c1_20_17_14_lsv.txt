@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_20_17_14_lsv.txt
+Number of Types:      130
+Number of Tokens:      265
+Type/Token Ratio: 0.490566

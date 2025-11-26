@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_22_16_14_jgg.txt
+Number of Utterances:        5
+Number of Tokens:      130
+Mean Length of Utterance (MLU): 26

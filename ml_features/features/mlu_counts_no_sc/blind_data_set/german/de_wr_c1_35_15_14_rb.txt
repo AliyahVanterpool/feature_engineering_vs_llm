@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/german/de_wr_c1_35_15_14_rb.txt
+Number of Utterances:        4
+Number of Tokens:       86
+Mean Length of Utterance (MLU): 21.5

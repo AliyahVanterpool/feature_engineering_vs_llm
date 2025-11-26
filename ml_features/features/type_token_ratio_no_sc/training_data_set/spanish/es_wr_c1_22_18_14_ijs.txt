@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_22_18_14_ijs.txt
+Number of Types:      119
+Number of Tokens:      251
+Type/Token Ratio: 0.474104

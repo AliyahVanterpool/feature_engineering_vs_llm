@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_23_15_14_amrp.txt
+Number of Types:      132
+Number of Tokens:      297
+Type/Token Ratio: 0.444444

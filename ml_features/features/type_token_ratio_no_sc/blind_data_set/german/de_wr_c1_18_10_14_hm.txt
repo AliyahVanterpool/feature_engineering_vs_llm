@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/blind_data_set/german/de_wr_c1_18_10_14_hm.txt
+Number of Types:       93
+Number of Tokens:      167
+Type/Token Ratio: 0.556886

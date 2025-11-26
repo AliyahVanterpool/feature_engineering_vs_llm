@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_19_13_14_igt.txt
+Number of Types:       79
+Number of Tokens:      163
+Type/Token Ratio: 0.484663

@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_24_12_14_dgc.txt
+Number of Types:      102
+Number of Tokens:      200
+Type/Token Ratio: 0.51

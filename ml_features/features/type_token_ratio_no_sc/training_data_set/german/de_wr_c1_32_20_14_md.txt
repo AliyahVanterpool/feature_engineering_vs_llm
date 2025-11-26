@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/german/de_wr_c1_32_20_14_md.txt
+Number of Types:      138
+Number of Tokens:      273
+Type/Token Ratio: 0.505495

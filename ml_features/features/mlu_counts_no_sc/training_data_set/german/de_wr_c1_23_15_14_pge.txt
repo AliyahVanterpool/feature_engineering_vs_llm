@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/german/de_wr_c1_23_15_14_pge.txt
+Number of Utterances:       23
+Number of Tokens:      299
+Mean Length of Utterance (MLU): 13

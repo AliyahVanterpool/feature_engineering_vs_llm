@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_18_13_14_mscm.txt
+Number of Types:      170
+Number of Tokens:      390
+Type/Token Ratio: 0.435897

@@ -1,0 +1,4 @@
+File: cleaned_text_no_sc/training_data_set/spanish/es_wr_c1_24_16_14_dpd.txt
+Number of Types:      109
+Number of Tokens:      218
+Type/Token Ratio: 0.5
