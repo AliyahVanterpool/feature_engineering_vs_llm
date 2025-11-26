@@ -1,0 +1,48 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_19_9_3_VJ
+Year data collection: 2019
+Placement test score (raw): 23 / 60
+Placement test score (%): 38.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Lenguas modernas y sus literaturas
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 11
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): Chinese
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 12
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The last week, I watched on tv a Chinese romantic movie.
+
+It was about a university girl that ends up living by accident with a boy that study physical. 
+
+They fall In love, but they were afraid of being rejected so nobody said anything. During this history, their former partner appeared, so that complicates their life even more.
+
+At the end, they said their feelings and they converted in a love couple. 
+
+It was a beautiful history about a innocent love without so much drama.

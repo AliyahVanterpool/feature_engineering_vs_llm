@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_18_15_14_MBN
+Year data collection: 2020
+Placement test score (raw): 53 / 60
+Placement test score (%): 88.3
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Turismo
+Year at university/school: 1º de Turismo
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: There is a man who finds a baby in an abandoned street but he doesn't care about it and he is leaving it to all people, a man who is walking on the street or inside the baby cart who has another baby of a women that is buying some clothes or food. When he see that anyone wants that baby, he also thinks in kill it, but, finnaly he found a leter inside the clothes of the little baby, that says the baby hasn't parents, so the man take care of the baby to his home.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_16_12_13_JA
+Year data collection: 2012
+Placement test score (raw): 37 / 120
+Placement test score (%): 30.8
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 16
+School/University/Institution: IES San Juan de la Cruz (Úbeda)
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 4
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... the boy and  his dog chased a frog and could not escape was locked in a glass jar, but at night while the boy slept the frog escaped. When the bou woke up he saw that the frog had escaped and came out with his dog to search the frog in the woods. The boy could not find the frog and unwittingly callous to a pond where he was he family of the frog, so he could find and return home together.

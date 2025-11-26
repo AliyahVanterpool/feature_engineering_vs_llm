@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_15_3_GGG
+Year data collection: 2019
+Placement test score (raw): 42 / 60
+Placement test score (%): 70
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Wales
+Stay abroad (when): 2018-2019
+Stay abroad (months): 10
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: 
+Text: The film was called “Diecisiete” and tells the story of a young boy who was in a reformatory institution. This boy was really shy and didn’t want to socialize with the other boys there. The people who where in charge decided that it would be a good idea if he looked after a dog. After some months teaching tricks and educating the dog, it was adopted. The boy was so sad that he decided to scape and with the company of his brother and grandmother travel across Cantabria looking for the dog while they improve the relationship between the two brothers.

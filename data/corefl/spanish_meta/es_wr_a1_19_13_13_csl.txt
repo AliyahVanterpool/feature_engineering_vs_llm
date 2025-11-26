@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_19_13_13_CSL
+Year data collection: 2012
+Placement test score (raw): 31 / 120
+Placement test score (%): 25.8
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 19
+School/University/Institution: IES Santísima Trinidad (Baeza)
+Major: 
+Year at university/school: 2BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A1 (lower beginner)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 1.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy had a frog and while the boy sleep the frog went out, the next day the boy saw that the frog was not there, then the child looked for the frog in many places, but a deer shot the child to the water. Finally the boy find your frog with your family, the boy grabbed the frog and wave goodbye with his hand.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B2_19_10_14_LG
+Year data collection: 2019
+Placement test score (raw): 46 / 60
+Placement test score (%): 76.7
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universität Bremen
+Major: KMW + ESC
+Year at university/school: Linguistic
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Australia, New Zealand
+Stay abroad (when): 2018
+Stay abroad (months): 10
+Language certificates (type and level): IELTS B2
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: 
+Text: Chaplin walked through a street, where a lot of violence happens. Suddenly he found a child on the street. In the following he tried to find hie mother but he wasn't successful. During his search for the mother he got in an controversial with a police officer. After Chaplin tired to find the mother of the child he tried to give the child to a man on the Street. The whole set up is looks really dirty and destroyed.

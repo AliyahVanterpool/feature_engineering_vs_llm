@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_18_12_13_MGC
+Year data collection: 2012
+Placement test score (raw): 43 / 120
+Placement test score (%): 35.8
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 18
+School/University/Institution: IES Santísima Trinidad (Baeza)
+Major: 
+Year at university/school: 2BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy was playing with his dog and his frog. Next morning, when the boy woke up, he saw that the frog wasn't in the vase because the overnight the frog escaped and it went to the forest. The boy went to the forest with his dog to search the frog. He looked at the trees and he shouted to find it. The boy was worried and he looked for the frog on a rock. A deer pushed the boy and he fell in a river, in a. The boy  goet out the water and found the frog with it family. The boy caught the frog and say goodbye to it family.

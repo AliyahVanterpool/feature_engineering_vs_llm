@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_14_9_13_MAMG
+Year data collection: 2012
+Placement test score (raw): 35 / 120
+Placement test score (%): 29.2
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 14
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: A day, David and his dog (Perry) looked at a frog that found in the forest and put in a vase. Then, David and Perry went to the bed. The frog, take advantage of the David and Perry didn't look at it, try escape and escaped of the vase and went out of the house. At the morning again, David and Perry got up and looked at the vase's frog and ... the frog didn't is in the vase! They was worry

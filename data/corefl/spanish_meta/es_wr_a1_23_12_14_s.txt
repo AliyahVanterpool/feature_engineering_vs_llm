@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_23_12_14_S
+Year data collection: 2017
+Placement test score (raw): 13 / 60
+Placement test score (%): 21.7
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 23
+School/University/Institution: UNIVERSIDAD DE JAEN
+Major: TRABAJO SOCIAL
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): no
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 32
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: In this video, we can see a man goes down the street and he finds a baby. The man tries to get rid of the baby but people look at him badly because 
+he wants to leave the baby in a cart for a lady who was walking with her baby. On other hand, the man tries to leave the baby in the same places where he had found him but a policeman sees it. Finally, He finds a note on baby clothes in which it says that the baby is an orphan. the man is very sad to see that the child is alone and takes the baby with him to take care of him.

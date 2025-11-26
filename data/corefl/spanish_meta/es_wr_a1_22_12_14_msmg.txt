@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_22_12_14_MSMG
+Year data collection: 2017
+Placement test score (raw): 13 / 60
+Placement test score (%): 21.7
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: This short video is about Charles Chaplin. On this, we can see one story of this famous character, in where he is walking on the street and find a baby abandoned in the trash. Charles Chaplin catches him and try to find his owner. Walking on the street, he find lot of people and try to give them the baby but all reject him. Finally, he sit down on the street and find a paper in the jacket of the baby where was written some words like "love and care the little child" and he decided care him.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_19_13_3_PMB
+Year data collection: 2019
+Placement test score (raw): 42 / 60
+Placement test score (%): 70
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Historia del Arte
+Year at university/school: 3
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Elementary A2 y First Certificate B2
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I saw was Adam's Family in the cinema with my boyfriend. It's an animatión film for children but also for the people who saw the originals one. It's about a family conformed for monsters who live far from the normal village because they are afraid from the village people to dislike them and want them to leave. At the end they come down and meet they neightbours at first they are not accepted but when they see all have strange things they accept them and the Adam's finally have a place to live in peacefully.

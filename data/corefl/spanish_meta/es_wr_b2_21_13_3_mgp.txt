@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_13_3_MGP
+Year data collection: 2017
+Placement test score (raw): 41 / 60
+Placement test score (%): 68.3
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 21
+School/University/Institution: Universidade da Coruña
+Major: Simultaneidade: Grao en Español e Inglés: Estudos lingüísticos e literarios
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The film is "The Dead". It is based on Joyce's short story and talks about a party in which Gabriel and Gretta take part. Because of a poetry reading, Gretta remembers a love relationship she had in her teens with a young man who died. As a contrast, Gretta's memories are finally more powerful than happiness we contemplate in that party. Gabriel will be the main witness of his wife's retrospection by reflecting on tempus fugit, death and destiny.

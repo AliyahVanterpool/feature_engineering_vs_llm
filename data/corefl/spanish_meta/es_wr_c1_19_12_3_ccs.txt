@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_19_12_3_CCS
+Year data collection: 2019
+Placement test score (raw): 48 / 60
+Placement test score (%): 80
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: Segundo
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 4
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): German
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: 
+Text: The last film I watched was a Spanish production called "Todos lo saben". It is about a family half Argentinian half Spanish that has to go through a tough time when the older daughter disappears during a family celebration. The main character, also, has some struggle dealing with a non solved sentimental situation with a friend of her past, who turns out to be the biological father of the missing girl. When he is told about this, he inmediately gets more and more involved and even gives all he has in order to save the girl.

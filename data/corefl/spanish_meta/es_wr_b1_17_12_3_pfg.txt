@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_17_12_3_PFG
+Year data collection: 2019
+Placement test score (raw): 32 / 60
+Placement test score (%): 53.3
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 17
+School/University/Institution: Universidad de Granada
+Major: Educación Primaria Bilingüe
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Pet(B1)
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I have sawn is IT. It is a horror film in which the principal characters are a group of children and an evil clown. The film is about the history of that children and all the things that happen with the clown. One of that things is that the clown kidnap the young brother of one of that children and they want to investigate what happens to him. When they are trying to find the boy, the clown attacks them.

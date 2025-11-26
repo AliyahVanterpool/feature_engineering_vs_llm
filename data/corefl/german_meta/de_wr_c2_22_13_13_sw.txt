@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C2_22_13_13_SW
+Year data collection: 2016
+Placement test score (raw): 59 / 60
+Placement test score (%): 98.3
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 22
+School/University/Institution: Bremen
+Major: BA English Speaking Cultures: ESC, Cultural Studies
+Year at university/school: 1st year undergraduate
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 8
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA
+Stay abroad (when): 
+Stay abroad (months): 13
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): Spanish, French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 
+Where the task was done: Inside classroom
+Resources used: 
+Text: One day there was a little boy sitting in his room with his dog. Together they are looking at a frog that is sitting in a glass jar.While the boy sleeps at night the frog escapes from its glass jar and when the boy wakes up in the morning, he sees that the frog is gone. Together with his dog he goes looking for the frog. They walk through the woods and climb on rocks, but the frog is nowhere to be found.At one point they get to a cliff and suddenly a deer appears and pushes both the little boy and the dog off of that cliff.They fall into the water and swim back to the land where they sit down on a fallen tree.And next to this tree they find the lost frog who appears to have found his family.

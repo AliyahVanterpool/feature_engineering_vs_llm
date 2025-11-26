@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_18_13_14_SJH
+Year data collection: 2020
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Turismo
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 30
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: At firts we can see the protagonist, who is Charles Chaplin, seaching a baby in the street, and he try to look for his mother. Chaplis thinks that his mother is a woman who walk near to him, but she wasn't. Later, he tries to put the baby in the street again, but the protagonist saw a police man and he pick up the baby again. After that, Charles gives the baby to an unknown who gives the baby to the woman before, and the woman gives again the baby to the protagonist. Finally, Charles Chaplis realizes that is a baby who his mother was abandoning.

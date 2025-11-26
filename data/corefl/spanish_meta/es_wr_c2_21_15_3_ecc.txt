@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_21_15_3_ECC
+Year data collection: 2019
+Placement test score (raw): 56 / 60
+Placement test score (%): 93.3
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Traducción e interpretación
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Great Britain
+Stay abroad (when): 2016
+Stay abroad (months): 2
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): German
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 12
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The last film I saw was Maleficent 2. I went to the cinema last week with some friends to see it, taking advantage of the reduction in the ticket price, since it was "La fiesta del cine". The film deals with the story of Maleficent, the known villain of "Sleeping Beauty", but turning it around and showing the viewers a completely different point of view. This second part of the film goes deeply into the relationship between both protagonists, Maleficent and Aurora, and how they will fight and prepare an impending war with the humans.

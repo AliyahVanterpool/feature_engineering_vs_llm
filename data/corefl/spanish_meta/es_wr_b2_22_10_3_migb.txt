@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_22_10_3_MIGB
+Year data collection: 2019
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 22
+School/University/Institution: Auburn University
+Major: Hispanic Studies
+Year at university/school: Master
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 12
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA, Ireland
+Stay abroad (when): 2012-2019
+Stay abroad (months): 49
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 1
+Where the task was done: Outside classroom
+Resources used: 
+Text: The movie is about an emotionally unstable man who on halloween night dressed up as a clown and starts killing people. The first encounterment is with a restaurant manager that kicks him out of the restaurant for harassing a couple girls. The man then starts following the two girls, who unfortunately end up walking in the clown's home. While in danger one of the two girls manages to call her sister for help. Both of the main girls die as well, meanwhile the sister gets in the house and is attacked but surprinsingly survives. However, at the end of the movie we see how her face is completely destroyed and goes crazy as well.

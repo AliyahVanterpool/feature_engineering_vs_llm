@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_25_1_2_BM
+Year data collection: 2017
+Placement test score (raw): 24 / 60
+Placement test score (%): 40
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 25
+School/University/Institution: Instituto de idiomas speak
+Major: Administración de empresas
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 24
+Years studying English: 1
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A1 (lower beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A1 (lower beginner)
+Proficiency (self-assessment) writing: A1 (lower beginner)
+Proficiency (self-assessment): 1 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 2
+Task title: Famous person
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: Shakira is a singer and a songwriter, she is from Barranquilla, colombia.            
+she live in España with her boyfriend and 2 sons, she is a beautifull women and very famous, she created a fundation (schol) for childrens in her city natal.
+she has won some grammy awars in her career musical, her boyfriend is a playersoccer in barcelona fc,  he has 40 years old, their sons milan has 4 years and sasha has 2 years old.

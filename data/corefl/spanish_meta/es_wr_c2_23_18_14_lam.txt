@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_23_18_14_LAM
+Year data collection: 2018
+Placement test score (raw): 58 / 60
+Placement test score (%): 96.7
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 23
+School/University/Institution: Universidad de Granada
+Major: Grado en Estudios Ingleses
+Year at university/school: 5º
+L1: Spanish
+Father's native language: Arabic
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Scotland
+Stay abroad (when): 2014-2015
+Stay abroad (months): 9
+Language certificates (type and level): First Certificate
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 6 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Outside classroom
+Resources used: 
+Text: While walking on the street, Charles Chaplin finds a baby on the ground. He tries to give it back to its mother, and get rid of it by leaving it where it was found and passing it to another man, but eventually the baby is given back to him and he finds himself stuck with it. Finally, Chaplin finds a note hidden in the baby's blankets saying that the baby needs someone to love it and care for it.

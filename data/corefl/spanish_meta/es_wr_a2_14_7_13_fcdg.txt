@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_14_7_13_FCDG
+Year data collection: 2012
+Placement test score (raw): 52 / 120
+Placement test score (%): 43.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 14
+School/University/Institution: IES La Madraza (Granada)
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 7
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French, Italian
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, a boy was playing with a frog in a vase. He loves his frogs, but when the boy slept at night the little frog escaped. The boy was worried and he and his dog decided to look for the frog. They shouted "frog!", look for at the forest, on the rocks... but the frog it wasn't a branch... It was a deer! And the deer  droped the boy and his dog to a river. They look behind a trunk and find the frog with his family. The boy was happy. They said goodbye and went home. The end.

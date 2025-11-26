@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_20_13_3_PGG
+Year data collection: 2019
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 2018-2019
+Stay abroad (months): 8.5
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 17
+Where the task was done: Both inside and outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Last weekend, I watched 'Titanic' on TV, a dramatic love story which revolves around a historical and catastrophic event: the famous sinking of the Titanic ship. We as audience know about the plot from an old woman's perspective, that is, from the reconstruction of her memories about a recent past. In the story,  Rose and Jack are the main characters, two passengers who would take part in the Titanic experience, a  technological British enterprise of greatness and luxury. 
+However, they belong to completely opposite social classes. Whereas Rose is from upper class level, Jack is a poor man who won a third-class ticket to sail the ship by playing poker. But, in spite of their apparently enormous differences, they madly fall in love to each other. The strong emotional bond they establish will also be their worst medicine. When the Titanic  hits the big ice iceberg and begins to sink, everyone is desperately trying to save his/her life. Rose and Jack eventually found each other and manage to get out of the ship. Nevertheless,  Jack finally dies, getting frozen in the icy waters, while Rose stays on a boat staring at him and crying over his corpse.

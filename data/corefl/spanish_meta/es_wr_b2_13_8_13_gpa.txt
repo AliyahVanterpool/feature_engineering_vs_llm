@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_13_8_13_GPA
+Year data collection: 2012
+Placement test score (raw): 76 / 120
+Placement test score (%): 63.3
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 13
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day a boy called Jim was playing with his dog and his frog, he likes animals very much. Some minutes later he went to bed.  Then the frog escaped. Next day Jim got up and saw that the frog wasn't in the bottle. He was worried. After that  Jim went to the forest and shouted , but without result. He tried climbing to a tree and later to a rock. Then a deer took he on and  dropped him to a river.  He saw a trunk and hold on it, and when he went out the water, he found his frog, and his frog's family! He took his frog and left the river, waving goodbye.

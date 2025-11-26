@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_19_12_14_ETQ
+Year data collection: 2018
+Placement test score (raw): 17 / 60
+Placement test score (%): 28.3
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: Segundo año
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.5 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Inside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: In this video, appears one man smokes. He finds a baby in the street crying and he takes the baby. He tries of cheat to one woman, putting this baby whit woman's baby. She see this and hits the man. Later, he tries of put the baby in the same place, but one police see this situation. Then, the man gives the baby to an older man and this man turns to put the baby whit the woman's baby. The police returns to give the baby to the first man. Finally, the men adopts the baby because is orphan.

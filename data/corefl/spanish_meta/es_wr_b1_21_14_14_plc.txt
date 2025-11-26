@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_21_14_14_PLC
+Year data collection: 2020
+Placement test score (raw): 34 / 60
+Placement test score (%): 56.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Cádiz
+Major: Estudios Ingleses
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate b2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): German
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: In the film, we can see how Chaplin was walking around the street when suddenly he found a baby. When he discovered the child he was so surprised and wanted to look for her/his parents. Chaplin saw a mother with a baby chair and he pretended to put the baby there furthermore, the mother confused him with a baby thief. 
+The day got worse and the police interviewed him about the baby. Tired of this situation he decided to abandon the baby when he discovered between her/his clothes a paper note with the message: love me, so he gets the baby with him.

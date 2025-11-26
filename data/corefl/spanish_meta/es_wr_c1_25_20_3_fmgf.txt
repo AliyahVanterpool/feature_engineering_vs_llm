@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_25_20_3_FMGF
+Year data collection: 2019
+Placement test score (raw): 48 / 60
+Placement test score (%): 80
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 25
+School/University/Institution: 
+Major: 
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 20
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: A movie that I have seen recently is "La meglio gioventú". It is an italian movie that displays the life of two brothers, Nicola and Matteo Carati. Nicola is a happy soul, always eager to open himself to others and aid them in what they need, he is a psychiatric doctor, Matteo is an introvert, at the start of the movie he intends to start a career studying literature, but meeting a young woman with mental problems will change the destiny of this two brothers. Matteo abruptly decides to change careers and join the military forces. The story cotinues, decade after decade showcasing the different paths that this two brothers, with their very different personalities, have to endure. It is a really charming movie that dwelves deeply into the psyche of their characters.

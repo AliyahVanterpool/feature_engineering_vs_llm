@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_21_15_14_CM
+Year data collection: 2019
+Placement test score (raw): 18 / 60
+Placement test score (%): 30
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4º Año
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Wales
+Stay abroad (when): 2017-2018
+Stay abroad (months): 9
+Language certificates (type and level): First Certificate (b2)
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): French, Russian
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: This short clip shows a funny man who finds an unknown baby in the middle of the street. Since he doesn't know what to do, he tries to get rid of him as soon as possible by leaving the baby in many different places and with different people. It is all set in a really comical atmosphere. However, when he finds an unexpected note within the baby's clothes, he decides to take care of him. Unfortunately, he was an orphan boy.

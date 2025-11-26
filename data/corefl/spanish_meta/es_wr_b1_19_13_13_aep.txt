@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_19_13_13_AEP
+Year data collection: 2013
+Placement test score (raw): 58 / 120
+Placement test score (%): 48.3
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 19
+School/University/Institution: IES Virgen de las Nieves
+Major: 
+Year at university/school: 1 BAC
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): Japanese
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a kid was playing with his pet frog. When he went to sleep, the frog got out of its jar. The kid went out to search for him, but didn't find him anywhere. He then climbed a rock to call out for his frog, while grabbing a tree branch, which was actually a deer anther. The deer threw him off the cliff. The boy fell 16 m to his death. He was then somehow reavived by his dog, after he removed the two arrows he had stuck in his skull for some reason. Then he found a lot of frogs, and began his new life amongst them. THE END

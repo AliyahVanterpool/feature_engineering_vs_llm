@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_33_15_3_DOC
+Year data collection: 2019
+Placement test score (raw): 28 / 60
+Placement test score (%): 46.7
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 33
+School/University/Institution: Universidad de Zaragoza
+Major: Filología Hispánica
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language listening: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 6
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I’ve seen it’s called Pretty Woman in my TV. It’s the story of a woman who works like a meeting woman when she knows a man who is a millionaire. Her life changes totally and little by little she is falling in love with him. But... he is falling in love with her too. She has some problems because the rich society don’t want to admit her. Because of that, she decide to come to her old life. Finally, when she tries to come, he goes at her home and he says to her that he is falling in love with her and he wants to live with her forever.

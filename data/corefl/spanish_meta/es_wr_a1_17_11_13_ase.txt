@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_17_11_13_ASE
+Year data collection: 2012
+Placement test score (raw): 32 / 120
+Placement test score (%): 26.7
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 17
+School/University/Institution: IES Hermenegildo Lanz
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: He is watching his frog, then he go to bed and when he get up the frog have escaped. The boy, worried, started look for some where. On the forest, in the tree, near to stone...At this moment, a deer push his to the river. He fallen to water. Finally he found the frog under the trunk and he said goodbye for the frog.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_22_16_3_IHM
+Year data collection: 2019
+Placement test score (raw): 56 / 60
+Placement test score (%): 93.3
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Master
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 16
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2017-2018
+Stay abroad (months): 9
+Language certificates (type and level): B2 Trinity, C1 acreditado por la universidad
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: "Maleficent" is a rewriting on screen of one of the classical fairy tales better known "The Sleeping Beauty". In this version of the fairy tale, the originally evil character is portrayed as a humanized fairy whose only sin is to have been betrayed by Aurora's father in the past. This man, now ruler of the kingdom suffers her revenge through a curse upon his daughter. However, while Aurora is growing up, Maleficent realizes she's not to blame for his father's mistakes, and takes care of the girl becoming a sort of godmother for her.

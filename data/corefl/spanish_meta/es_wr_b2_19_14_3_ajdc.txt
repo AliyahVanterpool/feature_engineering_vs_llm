@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_19_14_3_AJDC
+Year data collection: 2019
+Placement test score (raw): 46 / 60
+Placement test score (%): 76.7
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 2º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England, Canada, Ireland, Scotland
+Stay abroad (when): 2013, 2014, 2015, 2016, 2017
+Stay abroad (months): 5
+Language certificates (type and level): Advanced (C1)
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): Portuguese
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: 
+Text: In order to get started, I would like to say that there is a wide range of films I could have chosen to deal with in this task. However, as a great Harry Potters fan, and as I've recently watched all of this saga, I've finally decided to do it about the fourth film, called "The Order of the Phoenix".
+
+The film gets started when Harry and his Friends come up with the idea of attending a quidditch match. While the game took place, it was interrupted by the attack of Voldemort followers, known as "The Death Eaters". Afterwards, the whole film is about the the participance of Harry in" the Three Wizards tournaments", which at the end does not turn out to be what it seems to.

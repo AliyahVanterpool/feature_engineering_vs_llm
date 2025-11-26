@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_19_15_3_ARN
+Year data collection: 2019
+Placement test score (raw): 34 / 60
+Placement test score (%): 56.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Lenguas modernas y sus literaturas
+Year at university/school: 2°
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): Chinese
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: Recently I saw a film called Aladdin, its a remake of the old Disney film .The story talk about a young boy living in the dessert that make a treat with a wizard and collect a magical lamp that give the opportunity to choose three wishes, later he meet the princess and he fall in love with her so he decide to use the wishes to impress the princess , with the help of the lamp he becomes a prince of an invented kingdom and tries to marry with the princess but the wizard knows the truth and try to steal the lamp and manipulate the king to convince him to abdicate on him

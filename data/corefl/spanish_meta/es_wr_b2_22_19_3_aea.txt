@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_22_19_3_AEA
+Year data collection: 2017
+Placement test score (raw): 44 / 60
+Placement test score (%): 73.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Grado en Estudios Ingleses
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 19
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: Titanic is an amazing film in which a survivor of the horrible real accident with an iceberg of the well-known ship called as the film narrates her own love story that took place in the boat. 
+It is an incredibly passionate relationship between a very humble boy and a wealthy and pretty girl. The meet  during the journey and start dating in secret because this love was not accepted by the girl's rich family. 
+When the horrible crash occurs the boy decides to die in order to save her.

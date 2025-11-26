@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_21_9_14_ARS
+Year data collection: 2020
+Placement test score (raw): 36 / 60
+Placement test score (%): 60
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Empresariales
+Year at university/school: 1
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 12
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 3.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Outside classroom
+Resources used: 
+Text: there was a man walking on the street while he was smoking a ciggie. Suddenly, he sees a baby and decided to get him. Then he sees a woman and tries to put the baby on the pram but the woman says the baby is not hers. After the police coming he goes and tries to trick and old man.  He tells the old mand to hold the baby.So after many attempts, he decided to keep the child because he learns is an orphanage.

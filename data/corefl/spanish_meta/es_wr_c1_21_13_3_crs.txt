@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_21_13_3_CRS
+Year data collection: 2019
+Placement test score (raw): 49 / 60
+Placement test score (%): 81.7
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate (B2)
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 30
+Where the task was done: Inside classroom
+Resources used: 
+Text: Titanic is a film directed by James Cameron and it was first screened in 1997. This film is set in 1912 when the real accident happened. There are two main characters who are Rose and Jack Dawson. Rose is a rich girl who travels in the ship with her mother and her fiancée while Jack is a poor man who gets the ticket for travelling in the Titanic due to his good luck playing pocker. When Rose is trying to kill herself Jack appears and convinces her not to do it. They fall in love but then a tragedy happens, the Titanic clashed with am iceberg and it started to sink. A lot of people dies including Jack who dies by the side of his lover. However, Rose survives and she is the one who tells the story 84 years later.

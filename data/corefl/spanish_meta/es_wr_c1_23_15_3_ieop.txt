@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_23_15_3_IEOP
+Year data collection: 2019
+Placement test score (raw): 52 / 60
+Placement test score (%): 86.7
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 23
+School/University/Institution: Universidad de Granada
+Major: Grado en Estudios Ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Arabic
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Inside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Contagion is the last movie I've watched. This movie is about an epidemic based on the real life flu which ends up spreading across the globe. The movie focuses on how the vaccine against this disease is developed as well as the factors which facilitate the contagion. It is also a critique on alternative medicine as the antagonist in the movie is a journalist who claims to have found the solution to this epidemic and anticipates that the vaccine will not be effective. Finally the pharmaceutical industry wins and the vaccine is proven to be successful.

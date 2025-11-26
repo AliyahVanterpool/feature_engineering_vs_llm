@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_14_6_13_JMC
+Year data collection: 2012
+Placement test score (raw): 39 / 120
+Placement test score (%): 32.5
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 14
+School/University/Institution: IES Santa Catalina de Alejandría (Jaén)
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 6
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: A little boy find a frog and he pused the frong in a glass. When he returned his home, he go to his bedroom a he slept on his bed. At the next dia, the boy divered that the frog was escaped, and he got worried. The the boy went to the forest to look for the frog. He saw the frees, he saw in the stones but he wasn't find the frog. Then, he saw the frog in a lake, but the drop in to the lake. The boy find the frog with his family and leaved in liberty the frog and he returned home.

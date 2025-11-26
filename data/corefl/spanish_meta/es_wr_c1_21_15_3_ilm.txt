@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_21_15_3_ILM
+Year data collection: 2019
+Placement test score (raw): 51 / 60
+Placement test score (%): 85
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate (B2)
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: I have recently watched 'American History X'. I absolutely loved this film. Even if it is graphic and maybe not too suitable for a sensitive audience, it really shows a cruel reality still existent in modern day: fascism and racism. Even if some people don't see it like a modern problem, fascism is still present in our daily life's and it is gaining more and more power because of hateful politics. This film is a good example of how following past mistakes will only bring us more mistakes.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_19_13_14_IMPA
+Year data collection: 2018
+Placement test score (raw): 48 / 60
+Placement test score (%): 80
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Turismo
+Year at university/school: 2º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate Cambridge B2
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): German, French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 6
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: This video tells the story of a man called Charles Chaplin who finds a baby in an industrial city. Charles is poor man who  was having a stroll and smoking  when he found an abandoned kid on the floor. He tried to give the kid to a woman that already had her own baby. The woman tell him off for doing that and Chaplin ran away. Then, he tried to leave the kid in the same place where he found him. But surprisingly,  a policeman was there and didn't let him leave the child. After all, Charles faced the situacion and decided to look after the child.

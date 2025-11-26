@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_20_14_3_MVMP
+Year data collection: 2019
+Placement test score (raw): 16 / 60
+Placement test score (%): 26.7
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Wales
+Stay abroad (when): 2018-2019
+Stay abroad (months): 9
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): Portuguese
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: 
+Text: Set in a future North America known as "Panem", the Capitol selects a boy and a girl between the ages of 12 and 18 from each of the twelve outlying districts to compete in the annual "Hunger Games", a televised fight-to-the-death. The film is centered around Katniss Everdeen - a 16-year-old girl from District 12, who volunteers for her 12-year-old sister, Prim, when Prim's name is chosen - and Katniss's fellow District 12 tribute, Peeta Mellark, with whom she has some rather dramatic history. Katniss is then rushed to the Capitol, where she undergoes intense training before being thrust into the arena to fight to become the victor of the seventy-fourth annual Hunger Games.

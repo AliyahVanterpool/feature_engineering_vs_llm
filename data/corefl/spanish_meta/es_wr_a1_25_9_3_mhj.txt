@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_25_9_3_MHJ
+Year data collection: 2020
+Placement test score (raw): 7 / 60
+Placement test score (%): 11.7
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 25
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 9
+Where the task was done: Outside classroom
+Resources used: 
+Text: Yesterday I saw a film named "Live twice". The film is based in one old man with alzehimer. The man wanted to find his first love before that he forget his memory. He travels with the family and he lives a lot of adventures. 
+When he finds his love, he discovers that she has alzehimer to, and he doesn't remember him. Is a romantic film, but sometimes is hard and sad because the man lose memory many times.

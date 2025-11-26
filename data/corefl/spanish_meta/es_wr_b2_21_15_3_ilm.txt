@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_15_3_ILM
+Year data collection: 2019
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate (B2)
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I have watched is 'The King'. This film is the newest adaptation of Shakespeare's 'Henry V'. I found it quite slow when talking about the rhythm of the film. But the costumes, images and the actors are a very good representation of a medieval England. In general, I enjoyed watching this film but it is not one of my favorites. I think it has been more successful just because the main protagonists are well-known actors like Timothée Chalamet, Robert Pattinson or Lilly-Rose Depp.

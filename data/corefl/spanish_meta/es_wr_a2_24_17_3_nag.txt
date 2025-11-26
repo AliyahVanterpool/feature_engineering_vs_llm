@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_24_17_3_NAG
+Year data collection: 2019
+Placement test score (raw): 24 / 60
+Placement test score (%): 40
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 24
+School/University/Institution: Universidad de Sevilla
+Major: Comunicación audiovisual y Estudios de Interpretación de danza española y flamenco
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 17
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): England
+Stay abroad (when): 2010
+Stay abroad (months): 0
+Language certificates (type and level): UGR (B1), UIMP (destreza oral, B2)
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 4
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: Last film I watched was 'Interestellar': it is one of my favourites and I have it in DVD. It's about a future apocalipsis: humans have ended natural resources and there's nothing to feed new generations, so it's necessary to find other planet with similar Earth conditions to move there all the population or to start there another one from the beginning.  Then stargazers notice that the mission is not about saving  people on planet Earth, but finally they get back to Earth trought a new physical theory and save their family trought the time.

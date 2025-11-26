@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_27_10_14_NR
+Year data collection: 2018
+Placement test score (raw): 8 / 60
+Placement test score (%): 13.3
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 27
+School/University/Institution: Universidad Complutense de Madrid
+Major: Magisterio Infantil
+Year at university/school: 3º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 9
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: One day, when Charles goes on the street, he found a kid on the street floor, and he try to get rid of him. Then, he mets a miss with other baby, a policeman, and other man. Charles Chaplin give a found baby to him, however, that man put a baby in the stroller of the miss, and she gave him to Charles again.
+Then, he sat down, and when he take the baby, Charles realize that baby have a note where someone asks to be cared for.

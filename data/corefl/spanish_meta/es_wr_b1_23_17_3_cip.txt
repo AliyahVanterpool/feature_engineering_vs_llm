@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_23_17_3_CIP
+Year data collection: 2017
+Placement test score (raw): 31 / 60
+Placement test score (%): 51.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 23
+School/University/Institution: Universidade da Coruña
+Major: Grado en Inglés: estudios lingüísticos y literarios
+Year at university/school: 5º año
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Galician
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 17
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 2014-2015
+Stay abroad (months): 4
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 6 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last movie I've seen is "Pearl Harbor". The film deals with the Second World War and how the US went to war because of the attack on the Pearl Harbor military base. The protagonists are interpreted by Ben Affleck, Josh Hartnett and Kate Beckinsale. The story centers on a romance between the characters of Kate and Ben, but when everyone thinks that Ben has died in an air crash, Kate and Josh fall in love trying to overcome the death of their friend and their beloved respectively.
+
+Afterwards, Ben returns from the dead to discover that his girlfriend and his best friend have betrayed him. Everything is complicated when the Japanese army attacks the base of Pearl Harbor and more than 3000 soldiers die. Due to the US entry into the war, Ben and Josh are sent on a mission to weaken Japanese forces, but Josh dies in the attempt, not without first knowing that Kate is expecting his son. In the end, Kate and Ben raise their son together as they watch how the world survive the Second World War.

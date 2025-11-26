@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_19_12_3_ZVM
+Year data collection: 2019
+Placement test score (raw): 32 / 60
+Placement test score (%): 53.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: 2º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Preliminary English Test (B1)
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The last film I saw was Durante la tormenta. It was about a woman who was moved to a new house with ther family and found an old TV which owned to the last family who lived there. During a stormy day, a strange conection happened between the woman and the boy who live there before. That boy died that day in the past by an accident so the woman in that conection could save him of the death. That happen made that the woman's life changed at all. Since that moment, she had to found out where the little boy was in order to change the past and can recover her real life.

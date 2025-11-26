@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_29_4_14_NNM
+Year data collection: 2018
+Placement test score (raw): 35 / 60
+Placement test score (%): 58.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 29
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: 2
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 9
+Years studying English: 4
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Preliminary de Cambridge
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Inside classroom
+Resources used: 
+Text: This video is about a man who is walking and suddenly he looks a little boy who is on the floor in the middle of the street. At first, he is trying to put the little baby just beside other little child who belongs to a woman, but when the woman realized what the man is doing she starts to fighting with him. Later, the man try to put the baby on the floor, just where he found him, but a policeman is just looking him so he run and his last try is when the man who found the baby ask to an old man for having a baby just a second while he is doing something else, and again he runs. Finally the man found a little note where says that please care the baby and he goes with the baby maybe for doing what in the note put.

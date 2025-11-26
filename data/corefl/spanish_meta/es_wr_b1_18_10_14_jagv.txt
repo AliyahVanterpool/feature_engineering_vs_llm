@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_18_10_14_JAGV
+Year data collection: 2018
+Placement test score (raw): 38 / 60
+Placement test score (%): 63.3
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Estudios Inglese
+Year at university/school: 1º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Catalan, Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 12
+Where the task was done: Outside classroom
+Resources used: 
+Text: In this video Charles Chaplin finds a baby in a corner and he thinks that  he is property of a woman walking around and gives him to her, but he is not a child of  the woman and Charles leaves and leaves him in the same corner but he finds the police while he is doing it and has to leave with the child
+After he gives him to a person walking by and runs, and the person thinking again that is property of de woman, gives the baby to her. She sees Charles again and gives him to him.
+Eventually Charles reads in a note that the baby is orphan and decides to stay with him

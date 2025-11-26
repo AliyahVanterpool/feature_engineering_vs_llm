@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_22_10_14_GUG
+Year data collection: 2018
+Placement test score (raw): 24 / 60
+Placement test score (%): 40
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A1 (lower beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 1.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Inside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Charles Chaplin find a baby. He does not know what to do with it and tries to give it away. Nobody wants to stay with him. Try to leave it to a mother but it is not her son, so in the end it has to be left. The baby has been abandoned and has a note that says take care of him. In the end Charles Chaplin decides to stay and take care of him with a smile. Chaplin has had a strange day and the baby 
+the baby has improved the day.

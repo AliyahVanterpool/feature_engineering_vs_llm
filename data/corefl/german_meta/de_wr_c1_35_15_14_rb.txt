@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C1_35_15_14_RB
+Year data collection: 2018
+Placement test score (raw): 50 / 60
+Placement test score (%): 83.3
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 35
+School/University/Institution: Unversität Bremen
+Major: English Speaking Cultures
+Year at university/school: English Speaking Cultures
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 10
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): Spanish
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (German/English)
+Text: Charlie Chaplin's character finds a baby in an alley next to a trash can. After numerous attempts to get rid of the baby, and even after a short moment where he's thinking about throwing it into a manhole, he decides to take care of the baby himself. In the beginning of the video he almost gets crushed by downfalling bricks, because the alley is next to a construction site. The baby has a note on it that says: "Please love and care for this orphened child".

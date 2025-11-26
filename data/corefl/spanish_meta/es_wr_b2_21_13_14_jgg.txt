@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_13_14_JGG
+Year data collection: 2018
+Placement test score (raw): 46 / 60
+Placement test score (%): 76.7
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 3º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2014
+Stay abroad (months): 1
+Language certificates (type and level): Advanced (C1)
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): Chinese
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Outside classroom
+Resources used: 
+Text: In this video, a man is walking in the streets when he suddenly encounters a small tiny baby, who has been abandoned on the street floor. Sarcastically, he asks a woman passing by to take care of the creature, and he also hands the baby to an old man who was walking along. Finding that nobody would take care of the poor orphan child, the sir realises that he is the only one that can take care of the creature.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_19_15_14_LPI
+Year data collection: 2018
+Placement test score (raw): 60 / 60
+Placement test score (%): 100
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Traducción e Interpretación
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 4
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland, Canada
+Stay abroad (when): 2014, 2015, 2016
+Stay abroad (months): 3
+Language certificates (type and level): Certificate in Advanced English (C1)
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English), Spellchecker
+Text: Charles Chaplin is walking down a narrow and dilapidated street. He is struggling to avoid the rubble while smoking a cigar when he suddenly sees a baby lying on the floor. He picks it up and brings it to a woman carrying a pram, who refuses to take him though. Back with the baby, Chaplin gives the kid this time to an old man, trying to avoid the policeman who is following him. However, the old man puts the baby again in the pram of the woman, making her mad. Chaplin has no option but to take the kid and leave. He finally ends pitying the baby and taking care of him.

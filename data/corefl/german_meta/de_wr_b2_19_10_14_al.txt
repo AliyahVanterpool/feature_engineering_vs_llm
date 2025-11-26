@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B2_19_10_14_AL
+Year data collection: 2018
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universität Bremen
+Major: Bachelor
+Year at university/school: 
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 10
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2013
+Stay abroad (months): 5
+Language certificates (type and level): Cambridge Certificate
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): Spanish
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (German/English)
+Text: In the beginning of the sequence Charles Chaplin walks along a street, smoking a cigar and  suddenly finds a little child laying on the ground. He picks it up, sees a lady with a pram walking past and points out to her that she lost something and lays the child in the pram. The lady is not amused and Charles Chaplin brings the baby back to where he found it but a policeman is watching him – so he keeps the child. Under the pretext of having to close his shoes, he gives the baby to a stranger and runs away. The stranger however lays the baby again in the woman’s pram who is in a shop in the meantime and the stranger leaves. Charles Chaplin walks past the pram in the moment when the woman sees the baby in her pram. In this moment the policeman arrives and after a short discussion Charles Chaplin leaves – together with the child. He sits down on a pavement. While considering what to do now, he finds a letter with the beg to care for the baby. Charles Chaplin smiles and walks away carrying the child in his arms.

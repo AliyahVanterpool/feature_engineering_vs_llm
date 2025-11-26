@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_25_9_3_LRB
+Year data collection: 2017
+Placement test score (raw): 42 / 60
+Placement test score (%): 70
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 25
+School/University/Institution: 
+Major: Grado en Enfermería
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 11
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2015-2017
+Stay abroad (months): 26
+Language certificates (type and level): PET (B1), IELTS 7.5
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: 
+Text: I have recently watched the film Alien : Covenant. Is the new film of Ridley Scott of his Alien movie saga. The film tells the story of the space ship Covenant an its crew which is travelling to a new planet where they can start a new human colony. On this ship are travelling 15 members of the crew plus thousands of colonists and human fetus conserved on hibernation to start a new life in a different galaxy. Walter is also travelling on this ship, but he id an android who needs to make sure everything is perfectly save for the passengers while they are asleep.
+During the trip, some unspected casualties started to happend, this finished with the earlier awakening of the spaceship crew and the finding of a new habitable planet not found before. The capitain decided to land and explore this new planet but he could not imagine what they will find in there.

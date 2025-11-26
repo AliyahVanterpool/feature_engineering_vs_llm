@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C2_20_10_13_MC
+Year data collection: 2016
+Placement test score (raw): 57 / 60
+Placement test score (%): 95
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 20
+School/University/Institution: Bremen
+Major: BA Teaching Gym/OS: Maths, English
+Year at university/school: 1st year undergraduate
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 10
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Great Britain
+Stay abroad (when): 
+Stay abroad (months): 8
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): Latin, Spanish
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 
+Where the task was done: Inside classroom
+Resources used: 
+Text: One day, there was a little boy playing with his dog and a frog, which he had caught in a glas bowl. Unfortunately though they forgot to put the lid back on afterwards, and thus the frog jumped out of the bowl and ran off in the night. When the boy woke up the next morning he realized that the frog was gone and decided to search for him in the forest. He took the dog along and they walked through the park, looking behind every corner. Hes houted for the frog, climbed up trees and rocks, but the frog was nowhere to be seen. Suddenly, whilst the little boy was standing on a rock, a deer came from behind and pushed him into a lake. Together with his dog, he fell with his head first into the water. They climbed back out of the water, resting on an old tree. And behind that tree they finally caught sight of the frog, reunited with his whole frog family. The boy was very happy to see that his frog was doing well and decided to leave him in the nature where he belonged. They waved goodbye, and the little boy and the dog happily walked back home.

@@ -1,0 +1,44 @@
+Subcorpus: Learners
+Filename: DE_WR_B1_22_11_13_LS
+Year data collection: 2016
+Placement test score (raw): 39 / 60
+Placement test score (%): 65
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 22
+School/University/Institution: Bremen
+Major: BIPEB: German, English, Maths
+Year at university/school: 1st year undergraduate
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 8
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): Spanish
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 
+Where the task was done: Inside classroom
+Resources used: 
+Text: One day a little boy catched a frog in his garten. At night he is sitting in his room and watches the frog.
+ While he is sleeping, the frog escapes and jumpes away. 
+ The next morning the boy notices that the frog is away. Together with his dog he goes outside in the forest and searches for the frog.
+ He is searching for him everywhere. In a big tree, on a big rock...
+ Suddenly a deer appears and the boy and his dog fall in a pond. When they finally got out of the pond, they see the frog with his family. The boy decides that the frog should stay with his family and says goodbye to him.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_22_10_14_IAD
+Year data collection: 2018
+Placement test score (raw): 16 / 60
+Placement test score (%): 26.7
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Grado de Historia
+Year at university/school: Tercero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English), Spellchecker
+Text: This is a video about the movie of Charles Chaplin "The kid". This video show to Chaplin have found a child, but he don't caught. Later, he found a woman what She fight whit him why She found with baby in the carriage. When, He catch the baby and found a card. The card have got write a phrase with a message.  The message is of mother's baby. She say to Chaplin take care a baby. Finally, Chaplin take care a baby.

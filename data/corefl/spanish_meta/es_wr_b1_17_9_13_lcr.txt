@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_17_9_13_LCR
+Year data collection: 2012
+Placement test score (raw): 56 / 120
+Placement test score (%): 46.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 17
+School/University/Institution: IES Santísima Trinidad (Baeza)
+Major: 
+Year at university/school: 2BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a dog and aboy were watching a frog which was in a bottle. At night, the frog escaped when the boy and the dog got up, the frog was out. They went out to find the frog and they searched  everywhere; in the forest, a deer hit the boy and he felt into a little lake. Suddenly, they looked for the frog behind a trunk. They found the the frog with his family. So, they said to leave him with his family bocause he will be happier. THE END.

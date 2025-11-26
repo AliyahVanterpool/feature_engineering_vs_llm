@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_20_17_14_AVM
+Year data collection: 2019
+Placement test score (raw): 26 / 60
+Placement test score (%): 43.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad Complutense de Madrid
+Major: MAGISTERIO INFALTIL
+Year at university/school: 3
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 17
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2018
+Stay abroad (months): 1
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 3.75 / 6
+Additional foreign language(s): German
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: One day Chaplin, was walking around the street, while smoking, finds an alone baby in the street.
+ It tries to return it, to a women who was walking her son in the babycar, since it is not his, the woman was very angry with him, because he was trying to give her a baby that was not his either. To an old man, by means of traps. Even a policeman was watching him.
+But finally it finishes catching him affection. It was an orphan child.

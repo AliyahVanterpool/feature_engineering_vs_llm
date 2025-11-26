@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C1_48_9_14_JGP
+Year data collection: 2019
+Placement test score (raw): 52 / 60
+Placement test score (%): 86.7
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 48
+School/University/Institution: Universität Bremen
+Major: BiPEB
+Year at university/school: Englisch,Deutsch,Erziehungswissenschaften,Mathe
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 10
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Scotland
+Stay abroad (when): 1991-1992
+Stay abroad (months): 12
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: 
+Text: In this video clip Charlie Chaplin walks through a rather ugly, abandoned quarter of town facing different unpleasant situations which he manages to go through fairly light-hearted and poised, until,finally, he finds an abandoned child in a corner between two dustbins.Confronted with that situation he tries to get rid of that baby child but apparently it doesn't work out. After having attempted to lay the child into another child's carriage for two times and having being confronted with an angry mother and a depricating police man he eventually sits down to think about his situation and thereby finds a note in the baby's suit which asks him to "love and care for the orphant child." And Charlie Chaplin decides to do so and smiles at the baby and leaves.

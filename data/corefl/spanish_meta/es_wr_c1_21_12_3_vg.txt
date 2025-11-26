@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_21_12_3_VG
+Year data collection: 2019
+Placement test score (raw): 52 / 60
+Placement test score (%): 86.7
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2019
+Stay abroad (months): 9
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: Yesterday is a movie about a songwriter who struggles to make a living out of his music. One night, there is a blackout and he gets hit by a bus. The next morning, he discovers no one knows any of the Beatles’ songs. Up from till this point, he decides he is going to start singing these songs as if he was the writer. When he manages to achieve the success he had always dreamed of, he has to leave the love of his life behind. Finally, with the help of John Lennon, he decides to choose love over success and reveals the real truth.

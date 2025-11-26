@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_46_5_2_AV
+Year data collection: 2017
+Placement test score (raw): 17 / 60
+Placement test score (%): 28.3
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 46
+School/University/Institution: Javeriana
+Major: Comunicacion social
+Year at university/school: Mercadeo
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 5
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): USA
+Stay abroad (when): 2016
+Stay abroad (months): 0
+Language certificates (type and level): No
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 2
+Task title: Famous person
+Writing/audio details: written_online
+Minutes taken to complete the task: 8
+Where the task was done: Inside classroom
+Resources used: Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: Today, I want to talk about the President of ACOPI, Rosmery Quintero, who has been doing a good job for the benefit of small and medium entrepreneurs, with a very focused and judicious programs, which intend that the entrepreneurs increase their sales. Very good work. To highlight the program for exporting entrepreneurs, I already know several businesses that are selling in other countries with their advice.

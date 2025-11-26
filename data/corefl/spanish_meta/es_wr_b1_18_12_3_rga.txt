@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_18_12_3_RGA
+Year data collection: 2019
+Placement test score (raw): 36 / 60
+Placement test score (%): 60
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: estudios ingleses
+Year at university/school: 1
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: C1 (lower advanced)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I've seen it's It 2, I went to the cinema with some friends and surprisingly we were alone, while we were watching the film one of my friends started to make silly things such as making noises, sending whatsapp and disturbing us, but without harming us. When the film finished we went each one to our house because it was late. The film was the sequel of the previous one in which the same group of boys, now they were adults, went to his village because the clown who they thought that was dead wasn't and he started to kill people another time, so they have to stop it and save the village

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_21_15_3_AST
+Year data collection: 2019
+Placement test score (raw): 48 / 60
+Placement test score (%): 80
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate (B2)
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Inside classroom
+Resources used: 
+Text: The film is about an scottish policeman who has given up in almost every aspect of life except in his job. Due to several traumas such as the death of his brother and his divorce with his ex-wife, his mental state is in a very fragile shape which leads his pursue of greatness to fail miserably. Finally, it is revealed that the case he was covering was closely related to himself and, for that matter, he loses his job and commits suicide.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_14_5_13_PAVG
+Year data collection: 2013
+Placement test score (raw): 26 / 120
+Placement test score (%): 21.7
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 14
+School/University/Institution: IES Virgen de las Nieves
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 9
+Years studying English: 5
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... when the night. The frog learn the house. The boy searching the frog.

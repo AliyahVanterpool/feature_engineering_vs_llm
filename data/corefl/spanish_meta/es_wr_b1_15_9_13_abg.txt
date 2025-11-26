@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_15_9_13_ABG
+Year data collection: 2012
+Placement test score (raw): 56 / 120
+Placement test score (%): 46.7
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 15
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: The boy was sleeping and the frog escape. Next morning the boy was very worried hi went to look for the frog. The boy don't find because a deer push  boy a river. He find the frog with your family take the frog with the hand and wave goodbye the olders frogs.

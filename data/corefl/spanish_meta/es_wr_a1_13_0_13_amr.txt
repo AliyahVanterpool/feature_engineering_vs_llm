@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_13_0_13_AMR
+Year data collection: 2012
+Placement test score (raw): 29 / 120
+Placement test score (%): 24.2
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 13
+School/University/Institution: IES La Madraza (Granada)
+Major: 
+Year at university/school: 1ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 13
+Years studying English: 0
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, at the night, a boy with his frog sleeping. At the next morning the frog scape for the window. The boy and the boy's dog look for the frog. the boy look for, look for. and look for but the frog not appear. The boy and boy's dog fall at the river. and then appear the frog next to the trunk with his family's frog. The boy go to the house and the frog leave with his family.

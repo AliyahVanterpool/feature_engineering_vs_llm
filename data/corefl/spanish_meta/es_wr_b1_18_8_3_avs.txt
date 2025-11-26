@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_18_8_3_AVS
+Year data collection: 2019
+Placement test score (raw): 35 / 60
+Placement test score (%): 58.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Lenguas Modernas y sus Literaturas
+Year at university/school: Segundo
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): Italian, Japanese
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: 
+Text: Yesterday evening I saw Charlie and the chocolate factory. The film introduces us to Charlie, a poor humble boy and his family. Charlies finds a golden tickect which allow him and his granpa to visit the chocolate factory. The will know Willy Wonka, the factory owner, the oompa loompa and the factory's secrets with others visitors. Finally, you will lern to be proud of where you belong to, and be a good hearted person

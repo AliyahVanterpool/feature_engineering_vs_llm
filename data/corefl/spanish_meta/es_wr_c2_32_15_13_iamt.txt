@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_32_15_13_IAMT
+Year data collection: 2017
+Placement test score (raw): 56 / 60
+Placement test score (%): 93.3
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 32
+School/University/Institution: La Laguna / UNED
+Major: Licenciatura Matemáticas / Grado Estudios Ingleses
+Year at university/school: Licenciatura acabada / 1°
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 2014
+Stay abroad (months): 12
+Language certificates (type and level): IELTS
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): German, Dutch, French
+Proficiency (self-assessment) in additional language speaking: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language listening: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 8
+Where the task was done: Outside classroom
+Resources used: 
+Text: Once upon a time, a boy had caught a frog in the forest. He had put the frog in a glass  jar but the frog escaped while the boy was sleeping at night. The next morning, the boy found out that the frog was gone and he was distressed about it. So he decided to go out to the forest and look for it. He called it out loud, climbed to a tree to have a better view and got up some rocks to look for it. While standing on one rock, he leaned onto some branches. However, those were no ordinary branches but the horns of a deer. When the deer moved, the boy realised his mistake but it was too late, for the deer threw the boy off a cliff. the boy and his dog, who had accompanied him to the forest, fell in a pound. The held onto a log to get out of the water and much to his surprise, the boy found a frog with a handful of frog-children on the other side of the log. The boy took one of the tiny frogs and waved goodbye to the rest of the frog family.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_18_14_JSG
+Year data collection: 2018
+Placement test score (raw): 42 / 60
+Placement test score (%): 70
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England, USA
+Stay abroad (when): 2010, 2012, 2013
+Stay abroad (months): 25
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 12
+Where the task was done: Inside classroom
+Resources used: 
+Text: The protagonist (Charles Chaplin) is walking on the street and gets hit by an object thrown from a balcoon. After that he starts smoking a cigarette and, all of a sudden, he finds a dropped baby next to a bin. He picks the baby but he is constantly trying to get rid of the baby by giving it to someone around (a vagabond and a lady). In the end, he ends up having to stay with the baby, but he smiles and goes on wondering around with the baby.

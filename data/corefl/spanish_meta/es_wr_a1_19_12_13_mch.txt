@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_19_12_13_MCH
+Year data collection: 2012
+Placement test score (raw): 21 / 120
+Placement test score (%): 17.5
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 19
+School/University/Institution: IES Santísima Trinidad (Baeza)
+Major: 
+Year at university/school: 2BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A1 (lower beginner)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 1.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy is in his bedroom with his dog and his frog. Later suddenly the frog escape and the frog so to forest. When the boy see that be frog doesn't stay there, he leave with his dog look for the frog. A deer push the boy and he fall in river. He set up and continue look for his frog. The boy find the frog with his family and he catch his frog. In the end he wave goodbye.

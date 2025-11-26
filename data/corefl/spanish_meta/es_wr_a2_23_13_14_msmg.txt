@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_23_13_14_MSMG
+Year data collection: 2018
+Placement test score (raw): 29 / 60
+Placement test score (%): 48.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 23
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 3º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2013
+Stay abroad (months): 1
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: This video is about the actor Charles Chaplin, its title is "The Baby" and it is a black and white video as all Chaplin's films.. In the video, Chaplin founds an abandoned baby in the street, he tries to find his family but nobody meets the kid. Police man who walks through the street, thinks that Chaplin is doing a neglect. Finally, Chaplin finds a letter inside the baby, where someone says that the baby may be cared by someone.

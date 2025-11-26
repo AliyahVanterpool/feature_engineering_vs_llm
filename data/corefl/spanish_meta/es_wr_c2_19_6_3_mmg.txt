@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_19_6_3_MMG
+Year data collection: 2019
+Placement test score (raw): 55 / 60
+Placement test score (%): 91.7
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 1
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: English, Spanish
+Age of exposure to English: 14
+Years studying English: 6
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2018-2019
+Stay abroad (months): 10
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 900
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I saw was a few weeks ago and it's called Joker. The film is about one of Batman's most famous enemies, the  'Joker'. It's basically  about how he became a supervillian, It shows his past and how much he struggled in life, it talks about his mental illnes, his social and economic backround and how all that affected  him so deeply that he lost faith in society and slowly started to take revenge on everyone he thinks has hurt him at some point or could be a threat to him. After shooting and killing some important bussinesmen on the underground, he becomes a public figure seen as a revolutionary working-class hero and that's how his hunger for a rather violent  'social justice' begins.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_19_7_14_EMGV
+Year data collection: 2020
+Placement test score (raw): 30 / 60
+Placement test score (%): 50
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Grado en Turismo
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 7
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 6
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Charles Chaplin is Walking in the street when he stops to smoke a cigarette and he find a baby on the floor. He takes the baby and tries to give the baby to a woman with another baby but the woman doesn't want so he tries to give the baby to a men  who is walking in the street but he puts the baby with the woman other time and the woman gets angry with Charles Chaplin and gives he back. Finally, Charles Chaplin find a note in the baby's blanket that says please take care of him and Charles decides to keep the baby.

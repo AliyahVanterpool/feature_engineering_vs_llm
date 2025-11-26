@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_17_11_13_AAO
+Year data collection: 2012
+Placement test score (raw): 83 / 120
+Placement test score (%): 69.2
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 17
+School/University/Institution: IES Santa Catalina de Alejandría (Jaén)
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French, German
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, a boy was with his dog in a room, they had captured a frog. When they went to sleep the frog escape from the vase while they was sleeping in the bed. The next day they look at the floor and the frog wasn't in the vase so they went to look for the frog. The boy and his dog were shouting and looking for the frog when suddenly the boy come in the forest and a deer push him into a river with his dog. When they go oir of the river they found a group of frogs and his frog was in this group. He takes his frog and wave goodbye to the family of frogs.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_25_15_3_SVC
+Year data collection: 2019
+Placement test score (raw): 27 / 60
+Placement test score (%): 45
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 25
+School/University/Institution: Universidad de Málaga
+Major: Máster en Traducción para el Mundo Editorial
+Year at university/school: 1º (y único curso)
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: C1 (lower advanced)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: A man and a woman, who were friends since they were children and a couple when they were teenagers, play their childhood's game: when he has the tin box that the mother's man gave him as present when he was child,  he has to give her a challenge. If she overcomes the challenge, she can give him other the next challenge. Finally, they fall in love tough they are married, so they spend the rest of their lives together.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_17_10_13_MDHG
+Year data collection: 2012
+Placement test score (raw): 30 / 120
+Placement test score (%): 25
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 17
+School/University/Institution: IES Hermenegildo Lanz
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Gigraltar
+Stay abroad (when): 2011
+Stay abroad (months): 
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 1.75 / 6
+Additional foreign language(s): French, Latin, Ancient Greek
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: a boy found a frog and puted into the vase. After the boy  slept  his bed, but way the frog escaped it. When the boy got up noticed what the frog wasn't then the boy was very worried. In the morning gone looked for in the forest with his dog. The boy climbed tree  for looked for his frog but there wan't, then the boy continued looked for his frog from  all the forest. More late found with a deer what pushed and the finally droped for the rock. The boy  fell the river with his dog, then the boy found the trunk for save. Then save his dog and finally the boy found his frog what was in the river. The end.

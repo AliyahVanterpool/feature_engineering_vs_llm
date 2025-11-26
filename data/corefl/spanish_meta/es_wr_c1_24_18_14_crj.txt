@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_24_18_14_CRJ
+Year data collection: 2017
+Placement test score (raw): 48 / 60
+Placement test score (%): 80
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 24
+School/University/Institution: Universidad de Granada
+Major: Grado en Estudios Ingleses
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Chaplin was taking a walk and smoking when suddenly he found a baby abandoned in the street. He saw a woman with a baby carriage and he thought that the baby was hers, but she said to him that it was not, so he decided to leave the baby where he had found it, but he couldn't because a police officer was watching him. Then he asked a man to grab the baby for a moment, and he ran away. The man with the baby couldn't find him, so he left the baby in the baby  carriage of the woman, and she returned it again to Chaplin. Finally, he found a note which said that the baby was an orphan, and he decided to keep it.

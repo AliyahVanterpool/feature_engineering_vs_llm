@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_18_12_13_VDM
+Year data collection: 2012
+Placement test score (raw): 35 / 120
+Placement test score (%): 29.2
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 18
+School/University/Institution: IES San Juan de la Cruz (Úbeda)
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A1 (lower beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... when a boy go to bed, he stayed his frog in a bottle a it scaped and when the boy get up the frog didn't stayed in the vase and he's worriend and go to look for his frog with his dog in the forest

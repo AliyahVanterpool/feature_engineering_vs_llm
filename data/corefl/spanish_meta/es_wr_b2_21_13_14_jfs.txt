@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_13_14_JFS
+Year data collection: 2020
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: 
+Text: The streets are presented pretty dirty whilst people throw through the window their rubbish. Then, the figure of Chaplin shows up trying to find a cigarette and then lighting it. Just a few moment later, he finds a baby hidden between the trash. He starts to look for someone to look after the baby: he first goes after a woman with another baby and second, a man he finds walking peacefully; not to mention the police following him for his suspicious actions towards the baby. Although, no matter what he does, the baby ends up in his hands. At the end, Chaplin does not know what else to do and sits. He finds out a note between the baby's clothes explaining that the baby is orphan. After reading the note, Chaplin stands up with the baby and walks away.

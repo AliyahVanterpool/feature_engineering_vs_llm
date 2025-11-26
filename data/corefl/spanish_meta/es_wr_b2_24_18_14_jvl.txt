@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_24_18_14_JVL
+Year data collection: 2018
+Placement test score (raw): 40 / 60
+Placement test score (%): 66.7
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 24
+School/University/Institution: Universidad de Granada
+Major: Edificaion
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA
+Stay abroad (when): 2001
+Stay abroad (months): 4
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): Portuguese, Italian
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Charlie founds a newborn baby in the street when a woman pass next to him with a baby cart so he think its her baby, but it wasnt, so he try several times to get rid of the baby but no matter how hard he try, the baby always finish with him. At the end, Chaplin take a note from the babies clothes and read "please take care and give love to this orhpan child", so he leave with the baby.
+
+eeeeeeeeeeeeeeeeeeeeee

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_14_8_13_ALJ
+Year data collection: 2012
+Placement test score (raw): 55 / 120
+Placement test score (%): 45.8
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 14
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: This is the story about a boy and his frog. At night the frog escaped. When the boy got up, he started to look for his frog. He shouted and shouted but nothing. Frog, he started to look fo in the tree, later on the rock. And when he was looking for on the rock a deer pushed him and he fell into a river. When he was in the water he hold him in a trunk with his hand. After that he found a family of frogs, he took her frog and wave goodbye. End.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_17_15_13_AFM
+Year data collection: 2017
+Placement test score (raw): 53 / 60
+Placement test score (%): 88.3
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 17
+School/University/Institution: Instituto Recesvinto
+Major: 
+Year at university/school: 2º de Bachillerato
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: English
+Languages spoken at home: Spanish
+Age of exposure to English: 2
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Scotland
+Stay abroad (when): 2000, 2002, 2004, 2006, 2007, 2009, 2011, 2013, 2015
+Stay abroad (months): 4
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: One day,a little boy called Timmy was playing with his dog and his frog.He always kept the frog in a closed jar, fearing it would one day escape and starve in some lost place in the forests.However, that night he didn't close it properly, and when both him and his dog were asleep, the frog crawled out of the jar and escaped. The next morning, Timmy woke up to find that his second most loved pet (the first one was the dog, obviously) had ran away. He woke his dog up and they both ran out of the house. After weeks of searching throuh every known place to man, a deer who mistook him for a hunter pushed him off a cliff. At first, Timmy thoughthe would die there, but, when he looked up, he saw his frog and it's family. They invited him in for a cup of tea and they all lived happily ever after.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C2_20_14_14_FB
+Year data collection: 2019
+Placement test score (raw): 55 / 60
+Placement test score (%): 91.7
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 20
+School/University/Institution: Universität Bremen
+Major: FB 10
+Year at university/school: E-SC, Linguistik
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 6
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 2018
+Stay abroad (months): 6
+Language certificates (type and level): Cambridge Certificate
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 5.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 8
+Where the task was done: Outside classroom
+Resources used: 
+Text: In the short clip one can see Charlie Chaplin taking a walk through a run-down city where he finds an abandoned baby. Throughout the rest of the clip he tries to get rid of it by tricking other people into taking it. These include a woman, who already had a baby, and an old man. Each attempt to get rid of the baby fails, even leaving it in the place he found it, since an officer caught him doing so. The clip ends with Chaplin finding a piece of paper in the baby's blanket on which the plea to care for the orphaned baby is written

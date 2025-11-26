@@ -1,0 +1,43 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_18_5_3_LSG
+Year data collection: 2019
+Placement test score (raw): 42 / 60
+Placement test score (%): 70
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: 1°
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 5
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): A2
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): Catalan (Valencia)
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 600
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: A few weeks ago I watched again my favourite film: Breakfast at Tiffany's.
+This movie is based in a book of Truman Capote. In this film acts my favourite actress, Audrey Hepburn .
+ This film tell us the life of Paul Varjak, a writter, and Holly Golightly, a prostitute, and all the crazy things that happen when they meet.
+Firstly it seems a stupid film but, it has a really deep message about love and live.

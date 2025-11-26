@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_46_36_13_ARG
+Year data collection: 2017
+Placement test score (raw): 55 / 60
+Placement test score (%): 91.7
+Proficiency: C2 (upper advanced)
+Sex: Male
+Age: 46
+School/University/Institution: COLEGIO NTRA. SRA. DE LOS DOLORES
+Major: 
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 36
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 1990, 1991, 1993, 1994, 1995
+Stay abroad (months): 24
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 6 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 4
+Where the task was done: Outside classroom
+Resources used: 
+Text: Once upon a time, there was a little boy who lived happily with his two pets: a dog and a frog. His dog used to wander around the house freely but the frog spent the whole day inside a glass bottle covered with a lid that could only be opened by a person. One night, the lid was not tight enough and the frog escaped while the boy was sleeping. When he got up, he found out that his frog was not where it used to be and started to wonder what could have happened. His dog tried to encourage him and even forced him to go out to look for the frog. They both went to the country and searched every single place there, from a cave to the top of a tree. By chance, they were pushed towards a river and fell down into the water. Luckily, they discovered the little frog with its family.

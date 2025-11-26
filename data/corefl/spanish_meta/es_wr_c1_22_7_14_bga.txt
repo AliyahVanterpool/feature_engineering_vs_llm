@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_22_7_14_BGA
+Year data collection: 2021
+Placement test score (raw): 48 / 60
+Placement test score (%): 80
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad Complutense de Madrid
+Major: Traducción
+Year at university/school: Master
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 12
+Years studying English: 7
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): German
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 4
+Where the task was done: Outside classroom
+Resources used: 
+Text: The main character finds in a street corner a baby. After preparing a cigarette, he  moves the baby to a woman's baby cart, where another baby was. Afterwards, the woman gave him the baby back. Then, the main character gives the baby to a man who was going for a walk, and that man puts the baby in the baby cart of the woman again. The woman sees the baby again and gives the man the baby back. Then he founds a note inside the baby's clothes asking for love for the baby, who do not has parents.

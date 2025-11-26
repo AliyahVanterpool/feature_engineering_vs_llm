@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_14_8_13_RBJ
+Year data collection: 2012
+Placement test score (raw): 63 / 120
+Placement test score (%): 52.5
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 14
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Australia
+Stay abroad (when): 2010
+Stay abroad (months): 1
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: It's a fantastic day, Pete finds a frog. His dog and he are very happy but the night is here and they go to the bed. After that the frog isn't there so he goes out to look at the frog with his dog. They go to the forest. They look at in the trees, between the rocks and he shouts too. And sudenly apear a deer and push Pete and his dog to the river. They are fine because they swim very well. They go to a trunk and behind the trunk there are a family of frogs and the father is his missing frog, so Pete sees that the frog must be there and he takes other bug and waves goodbye. However the story repeat again with this bug and with other and other...

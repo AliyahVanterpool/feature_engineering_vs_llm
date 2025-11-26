@@ -1,0 +1,44 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_21_15_14_PGM
+Year data collection: 2018
+Placement test score (raw): 51 / 60
+Placement test score (%): 85
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Traducción e Interpretación
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 2015/16
+Stay abroad (months): 8
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.75 / 6
+Additional foreign language(s): German
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 11
+Where the task was done: Inside classroom
+Resources used: 
+Text: The first scene shows Chaplin walking down the street, trying to avoid the bricks that fell from the houses. Unfortunately, he is hit with some bricks and decides to smoke a cigarette. 
+He finds a crying baby who is laying on the floor and picks him up. He thinks he found the mother of the baby and procees to return him. The woman gets angry because that is not his child. 
+Chaplin tries to return the baby to the floor but a police officer appears, forcing Chaplin to take the baby with him. 
+He then fools an old man to keep the baby and run away. The old man gets rid of the baby placing him in the woman's craddle with her other child. As the time the woman finds out that the baby is there, Chaplin is walking down the street. The woman chases him and forces him to take the baby. 
+The scene ends with Chaplin discovering a note that asks him to take care of the baby, and so that he does.

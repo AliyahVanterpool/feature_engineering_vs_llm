@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_14_3_AIU
+Year data collection: 2019
+Placement test score (raw): 43 / 60
+Placement test score (%): 71.7
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: 
+Major: 
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2018-2019
+Stay abroad (months): 9
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: 
+Text: A group of disabled people is trained by a basketball trainer who does not like disabled people. He does not understand they have a problem so he treated them as if they were idiots. Both the group and the trainer learn from each other. But he learnt more from them than they did from him.They surprised everyone when they won almost every match they played at. Principles such as empathy, team spirit or loyalty are found in this group of disabled people.

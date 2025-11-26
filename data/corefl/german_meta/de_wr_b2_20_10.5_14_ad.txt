@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B2_20_10.5_14_AD
+Year data collection: 2018
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 20
+School/University/Institution: Universität Bremen
+Major: ESC, Religionwissenschaft
+Year at university/school: ESC, Religionswissenschaft/pädagogik
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 10.5
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Monolingual dictionary (Spanish), Spellchecker
+Text: Mister Chaplin enters a small alleyway. After he lights a cigarette, he finds a newborn next to a trashcan. While he tries to figure out where the child’s mother might be, a woman with a baby stroller enters the stage. Assuming she is the mother, he lays the newborn into the stroller, next to the woman’s child. As she is not the mother, she indignantly urges him to pick up his child and leaves the alleyway. While Mister Chaplin is laying down the newborn next to the trashcan again, a police officer enters the alleyway – Mister Chaplin is forced to take the child again. By a trick he hands over the child to a stranger, who is laying down the child in the baby stroller of the mother, who entered the alleyway earlier. After that Mister Chaplin walks across the stroller and, again, gets forced to pick the child up by the woman and the patrolling police officer. Not knowing what to do next, he sits down on the sidewalk and finds a letter, hidden in the child’s blanket, saying he should take care of the orphan. He seems to compassionate the child, takes it in his arms, gets up and leaves the stage.

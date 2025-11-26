@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C1_17_8.5_14_AK
+Year data collection: 2019
+Placement test score (raw): 51 / 60
+Placement test score (%): 85
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 17
+School/University/Institution: Universität Bremen
+Major: English-Speaking Cultures
+Year at university/school: English-Speaking Cultures, Germanistik
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 8.5
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Cambridge Certificate Advanced English C1, Cambridge Business English C1
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (German/English), Monolingual dictionary (Spanish)
+Text: The excerpt from Charlie Chaplin's film "The Kid" deals with the protagonist wandering aimlessly through rather dirty backyards and eventually discovering an abandoned baby wrapped in blankets. As he feels obliged to take care of the baby and cannot leave it lying next to a dustbin, he secretly tries to give it to a woman who passes with a pram and her own baby. This attempt to rid himself of the baby fails and thus the protagonist even considers to simply return the baby to the backyard where he found it. However, a police officer watches him and so he gives it to another man who then himself places the unwanted baby in the woman's pram. She suspects the protagonist and accuses him in front of the officer, which results in the protagonist's flight. As he eventually sits down, he finds and reads a piece of paper which was wrapped in the baby's blankets. This note declares that whoever finds this orphan child should care for it. Finally, the protagonist decides to follow the instructions and aquires a taste for being given the responsibility of caring for the abandoned baby.

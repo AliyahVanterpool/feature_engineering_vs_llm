@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_18_10_2_AHC
+Year data collection: 2017
+Placement test score (raw): 59 / 60
+Placement test score (%): 98.3
+Proficiency: C2 (upper advanced)
+Sex: Male
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Traducción e Interpretación
+Year at university/school: 1º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Advanced (C1)
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): Japanese
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 2
+Task title: Famous person
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: 
+Text: He is probably one of the most relevant presidents of the United States. Nobody could imagine that an African American would be elected president. Barack Obama came to break down the walls that divided the American society. His policies aimed to create a fairer country for everyone. For example, he tried to set up a national healthcare system so that poor people did not need a private insurance to be able to go to hospitals. He also promised that he would shut down Guantanamo Bay detention camp, but he could not keep his promise due to an unfavourable situation in the American Senate and House of Representatives. His cool and fresh style has been unique, but nowadays politicians such as Justin Trudeau are trying to approach the citizens with the same strategies that Obama followed. 
+Donald Trump's style is different from Obama's style. We still do not know whether Trump is going to be as esteemed as Obama or not, but it is obvious that they are completely different characters.

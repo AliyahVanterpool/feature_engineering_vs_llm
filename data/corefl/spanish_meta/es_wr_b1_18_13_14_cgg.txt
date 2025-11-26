@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_18_13_14_CGG
+Year data collection: 2020
+Placement test score (raw): 37 / 60
+Placement test score (%): 61.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Turismo
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: Chaplin was walking on the street where people throw objects out the window, then he takes out a box with cigarette butts, he takes one in his mouth and throw away his gloves, when suddenly he sees a baby in the street while a woman was walking with a baby carriage, so he thinks that that baby was hers but it wasn't.
+He tries to get rid of the baby, but he can't.
+After he sees a note in the baby's clothes, he decides to take care of it.

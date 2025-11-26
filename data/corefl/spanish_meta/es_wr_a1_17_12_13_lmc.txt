@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_17_12_13_LMC
+Year data collection: 2012
+Placement test score (raw): 29 / 120
+Placement test score (%): 24.2
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 17
+School/University/Institution: IES Santísima Trinidad (Baeza)
+Major: 
+Year at university/school: 4ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A1 (lower beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 1.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... The boy look at frog and the dog. The boy is a sleep in the bed tonight. The boy is worried. The boy look for in te forest and shout.

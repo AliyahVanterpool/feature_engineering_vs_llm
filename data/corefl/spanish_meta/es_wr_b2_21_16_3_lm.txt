@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_16_3_LM
+Year data collection: 2019
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 16
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England, Ireland
+Stay abroad (when): 2011, 2012, 2013, 2018-2019
+Stay abroad (months): 11
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Inside classroom
+Resources used: 
+Text: I watched Harry Potter last week. It was the second film, where Harry meets Tom Riddle and he tried to kill him (like in the rest of the films). In the film Harry meets Dobby, who tries to warn him of the dangers of going to Hogwarts that year, as Voldemort is closer to him and is in better shape since their last encounter, where he was just a face attached to one of Harry’s professors. Many of Harry’s friends are petrified along the film, until Harry manages to open the Chamber of Secrets and fights the Obelisk. He kills the Obelisk, that happens to be one of Voldemort’s horcruxes. In the end, all of Harry’s friends are brought back to life and Harry is ready for another year of trying to be killed by Voldemort.

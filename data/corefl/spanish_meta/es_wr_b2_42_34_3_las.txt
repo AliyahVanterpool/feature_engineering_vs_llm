@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_42_34_3_LAS
+Year data collection: 2019
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 42
+School/University/Institution: Complutense de Madrid
+Major: Lingüística
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 34
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 1992
+Stay abroad (months): 4
+Language certificates (type and level): First Certificate
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): German
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Recently I have seen Loving Pablo. The film is about the last part of Pablo Escobar's life. He was the most important drug trafficker in Colombia in the 80s. Virginia Vallejo is a very famous journalist in Colombia and she met Pablo Escobar in a private party in his house. From this moment they became lovers, despite he was married and had two children. During this years, he tried to become a congressman in order to stop the extradition law which is about to be approved.

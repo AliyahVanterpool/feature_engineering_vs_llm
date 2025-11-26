@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B2_23_14_14_GZ
+Year data collection: 2018
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 23
+School/University/Institution: Universität Bremen
+Major: LA, BA
+Year at university/school: Englisch, Germanistik
+L1: German
+Father's native language: Italian
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): USA, England
+Stay abroad (when): 2007, 2014, 2015, 2010
+Stay abroad (months): 0
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 31
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: Charlie Chaplin's Film deals with a foundling which he notices laying on the street and his struggle to seek out a place where he could leave the child without feeling guilty. Since his attempts of leaving the baby in another woman's stroller remain unsuccessful and the idea of giving the baby to strangers turns out the same way, he gets used to keeping the baby. As he finds a note in the baby's clothes which bid the person finding the child to love it and care for it, it seems like Chaplin decides to do so.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C1_21_12.5_14_MR
+Year data collection: 2018
+Placement test score (raw): 52 / 60
+Placement test score (%): 86.7
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 21
+School/University/Institution: Universität Bremen
+Major: Grundschullehramt (BiPEb)
+Year at university/school: Englisch, Deutsch, Elementarmathematik
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 12.5
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 21
+Where the task was done: Inside classroom
+Resources used: Bilingual dictionary (German/English), Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: The short video clip "The kid - the baby" is an excerpt of the comedy movie "The kid"  by Charles Chaplin, which was published in 1921. It deals with the issue of responsibility. The protagonist Charlie suddenly finds a baby in an absent corner beside some bins. He takes the baby and tries to hand it to several other people which he meets on the streets. As he does not know to whom the baby belongs, he hands it to several other passer-bys. For instance, Charlie tries to put the baby into a baby buggy of a woman, who reacts impulsive and aggressive. She hands the baby straight back to him. To conclude, he does not know where to take the baby, for all his tries to get rid of the newborn failed. Therefore he sits down with it and finds a small letter. In this letter it is written that the writer of it could not take care of the baby and hopes that somebody would take care instead. By this, the short clip ended.

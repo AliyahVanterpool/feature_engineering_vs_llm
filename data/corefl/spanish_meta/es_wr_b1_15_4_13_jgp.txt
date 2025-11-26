@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_15_4_13_JGP
+Year data collection: 2012
+Placement test score (raw): 57 / 120
+Placement test score (%): 47.5
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 15
+School/University/Institution: IES Santísima Trinidad (Baeza) (BAEZA)
+Major: 
+Year at university/school: 4ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 11
+Years studying English: 4
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy went to  bed and he kept his frog in a vase, and he slept with a dog, when he woke up from his bed, the frog wasn't there and the boy and his dog went to the countryside to try to find the frog, they go up a rock  but he was holding the horns of a  deer, when the boy saw the deer, fall into a river, when he tried to go out from the water, he go up a trunk and he find the family of his frog. The boy took his frog from the rest and he said goodbye.

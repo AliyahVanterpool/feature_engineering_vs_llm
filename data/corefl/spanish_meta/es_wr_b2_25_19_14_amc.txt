@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_25_19_14_AMC
+Year data collection: 2020
+Placement test score (raw): 40 / 60
+Placement test score (%): 66.7
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 25
+School/University/Institution: 
+Major: Grado en Biología
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 19
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate in English, Cambridge
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: A man finds a baby while he was walking in the street. In that moment he sees a woman with a baby trolley and thinks that is her baby, but it turns out it isn't, so he decides to let the baby where he found it. A policeman stops him from abandon the baby, so he starts trying to let the baby somewhere else. In the end, he finds a note hiden in the baby's clothes. The letter asks to love and care for the baby, who is an orphan, and the man's face shows sympathy.

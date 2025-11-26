@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_15_0_13_JPJ
+Year data collection: 2012
+Placement test score (raw): 55 / 120
+Placement test score (%): 45.8
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 15
+School/University/Institution: IES La Madraza (Granada)
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 15
+Years studying English: 0
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): French, Chinese
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, a little boy called Son Goku was watching his frog. The frog's name was Romero. At the night the frog go out to the forest. At the morning Son Goku was preocupated and goes out to the forest to find his frog. The child was shouting "Romero!!" but Romero can't hear him. The child asked to a Santa Claus' deer called Rudolph to help him, but Rudolph had the menstruation and was very angry and droped Son Goku to a river and start to swim like Michael Phelps. He grabed a big trunk, and behid the trunk was Romero teaching ninja's classes to his family.

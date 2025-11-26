@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_20_14_3_SP
+Year data collection: 2019
+Placement test score (raw): 42 / 60
+Placement test score (%): 70
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad de Granada
+Major: Estudios ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland, England
+Stay abroad (when): 2014, 2015, 2017, 2018-2019
+Stay abroad (months): 16
+Language certificates (type and level): First Certificate B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Inside classroom
+Resources used: 
+Text: The last film I’ve watched is “A Monster Calls”. This film is about a young boy whose mother suffers cancer. He suddenly starts seeing a special kind of tree that turns into a scary monster. The creature appears every night in order to tell the boy different tales so he’ll learn about them. At the end, turns out that the child was having these visions because he was so scared of losing his mother and ending up being alone.

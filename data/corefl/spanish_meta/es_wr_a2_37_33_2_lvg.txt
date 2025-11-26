@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_37_33_2_LVG
+Year data collection: 2020
+Placement test score (raw): 22 / 60
+Placement test score (%): 36.7
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 37
+School/University/Institution: UAQ
+Major: Lic. en Administración de Empresas
+Year at university/school: Maestría en Educación
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 4
+Years studying English: 33
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): Canada, USA, England
+Stay abroad (when): Since 2000
+Stay abroad (months): 0
+Language certificates (type and level): CAE
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 2
+Task title: Famous person
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: Benito Pablo Juárez García was born on 21 March 1806 and died on 18 July 1872. He was a Mexican lawyer and politician, who served as the 26th president of Mexico from 1858 until his death in 1872. Born in Oaxaca to a poor rural family of Zapotec origin, he became a well-educated urban professional and politician who married a socially prominent woman of Oaxaca City, Margarita Maza. He identified primarily as a Liberal and wrote only briefly about his indigenous heritage.

@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_37_20_3_MMM
+Year data collection: 2019
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 37
+School/University/Institution: Universidad de Granada
+Major: Filología Inglesa
+Year at university/school: 2013
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 12
+Years studying English: 20
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): CAE
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I have watched was based on a famous character portrayed in Batman's comic strips. The film called Joker points out controversial issues such as loneliness or mental illnesses in a society full of social discontent that do not offer  proper solutios to reverse them.
+Social discontent is opposed to social welfare, social status makes a difference in people's daily life, low status citizens becoming more and more oppresed while rich people showing  a fake compassion towards them

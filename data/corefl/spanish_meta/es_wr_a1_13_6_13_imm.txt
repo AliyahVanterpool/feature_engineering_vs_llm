@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_13_6_13_IMM
+Year data collection: 2013
+Placement test score (raw): 34 / 120
+Placement test score (%): 28.3
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 13
+School/University/Institution: IES Virgen de las Nieves
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 6
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy and a dog found a frog in the night. The frog escape when the boy was sleeping and go out of the home. In the morning, the boy was crying, he go to the lake to find other frgo, but, her dog found the frog before them. The boy was happy again. The frog escape again in the evening, but this way, the dog can't found the frog. Every night, the frog come back at the window of the boy. the frog is today an animal very normal, but the frog of the history was in reality a secret princess, she need a kiss for the boy but the dog is dangerous for she.

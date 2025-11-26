@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_27_19_3_AMT
+Year data collection: 2019
+Placement test score (raw): 23 / 60
+Placement test score (%): 38.3
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 27
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 19
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2015
+Stay abroad (months): 9
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: The film "Mad Max: Fury Road" is a action movie of the filmaker George Miller. The film is about an invented world in which a group of princesses try to scape from their kidnapper. Along the story, they find some soldiers that they will help them to run away in a massive vehicle across the desert. One of the soldier is Max Rockatansky who is the police officer and one of the protagonist of the film.  The movie is full of action, races and adrenaline. The first film was "Mad Max" and it was followed by another 2 more: "Mad Max Beyond Thunderdome" and "Mad Max 2"

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_41_14_2_MSV
+Year data collection: 2017
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 41
+School/University/Institution: Universidad de Burgos
+Major: Humanidades/Lingüística
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA
+Stay abroad (when): 2000
+Stay abroad (months): 12
+Language certificates (type and level): Cambridge English Advanced
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 2
+Task title: Famous person
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: She is a very famous Spanish actress living abroad, in the USA. She is married to another famous spanish artist and they have now two children, in an apparently  very happy life. Her work has been very sucessful since she left her country, but still, here in Spain she is always critized by most of people. I am talking about Penelope Cruz, whose role playing in "Volver", by Almodovar, was, in mi opinion, her best role ever played. In fact, she won an Oscar for it. I think it is a pity that  her value is not recognized and I am sure that in the future she will be remembered as one of our best actress.

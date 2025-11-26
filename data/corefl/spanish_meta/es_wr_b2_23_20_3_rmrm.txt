@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_23_20_3_RMRM
+Year data collection: 2019
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 23
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 5º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 20
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate (B2)
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: The girl on the train was the last film I've watched. This film is about a woman, Rachel, who is in love with the life that a couple that she sees through the window of the train has, because it seems pretty perfect in comparison with her life. But one night, an event turns everything upside down for everyone, a night where Rachel has one of her blackouts due to her problems with alcohol according to her ex husband. From this point Rachel starts to have flashbacks about that night that lead into solving the crime that happened.

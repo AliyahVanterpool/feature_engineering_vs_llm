@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_13_8_13_ALL
+Year data collection: 2012
+Placement test score (raw): 43 / 120
+Placement test score (%): 35.8
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 13
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: Boy and his dog saw a frog in the vase. In the nigth the boy go to bed and the frog escape. When is day the boy is worried. The boy look for the frog. The boy climb in a tree and shout. The boy climb in a roch and shout. A deer push the boy. The boy and his dog fall a river. The boy fall to water. The water leave in the trunk. Begain the trunk there are a family of frogs. The boy find his frog, take in his hand and wave goodbue.

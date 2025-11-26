@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_22_19_14_IMA
+Year data collection: 2018
+Placement test score (raw): 39 / 60
+Placement test score (%): 65
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4 curso
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish, Arabic
+Age of exposure to English: 3
+Years studying English: 19
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2012
+Stay abroad (months): 12
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): Arabic
+Proficiency (self-assessment) in additional language speaking: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language listening: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 17
+Where the task was done: Outside classroom
+Resources used: 
+Text: Chaplin appears walking on the street apparently doing nothingt. He finds a lost baby and cares about it wondering what happened to him. After many attempts to find someone who takes the baby and thinking what to do, he decides to keep it himself. He discovers a note in the baby’s jacket that makes his mind change. It’s interesting the fact that everything is clearly understood despite no one speaks a single word.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_21_6_14_IMHG
+Year data collection: 2020
+Placement test score (raw): 32 / 60
+Placement test score (%): 53.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 14
+Years studying English: 6
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2017
+Stay abroad (months): 3
+Language certificates (type and level): b1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 4
+Where the task was done: Outside classroom
+Resources used: 
+Text: We can see Chaplin walking in the street. Suddenly, he came across with a baby who apparently is alone. Then, he sees a mother and he decided to give the baby to her but she refused him. Therefore, he left the baby in the steet but a policeman saw him so he catches him again. Thinking in what to do with the baby he saw a homeless and he gives the baby to him and the homeless sees the woman again and he gives it to her but again the policeman comes and Chaplin catches de baby. He decides to take care of the baby while he reads a note that says "please love me".

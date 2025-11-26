@@ -1,0 +1,43 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_19_11_14_NLLB
+Year data collection: 2018
+Placement test score (raw): 36 / 60
+Placement test score (%): 60
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 2º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Trinity B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: 
+Text: This story starts with a man, who is walking and somebody is throwing "things" from the balcony. Suddenly, he finds a baby in the floor of the street. So, he takes it, and tries to look for somebody that could belong that baby. He sees a woman, with a baby carriage, and thinks about the baby he has could be of that woman too. But when he leaves the baby in the car, the woman gets really angry, and they take over. 
+He's going to leave the baby in the same place where he found it, but a police man sees it. So he knows he couldn't do that.
+The man, continue up looking somebody to give the baby, and he cheats an old man. That old man surprinsigly meets with the same woman as before and leaves again the baby in the same baby carriage. When the woman sees it, the first man is casually walking on there. So she calls the police man and gives back really angry. 
+The man realizes that he can't get rid of that baby. He sits down in the street and finds inside the baby a letter which said "Love and care that orphan baby". The man smiles and decided to stay with the baby.

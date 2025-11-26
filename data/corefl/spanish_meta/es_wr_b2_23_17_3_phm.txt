@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_23_17_3_PHM
+Year data collection: 2019
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 23
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 17
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland, England
+Stay abroad (when): Aged 14 (1 month England), aged 17 (3 months Ireland), since 19 onwards (1 week UK every year)
+Stay abroad (months): 5
+Language certificates (type and level): Cambridge First Certificate
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): Basque, German
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 17
+Where the task was done: Outside classroom
+Resources used: 
+Text: Marie Antoinette' was filmed in 2006. The Austrian protagonist of this drama gives the title of the film. An arranged marriage with a French prince completely changes her life as she is now compelled to live in a foreign and luxurious palace. At first, it was difficult for her to get used to the new lifestyle that was presented before her, though she gradually becomes part of the royal family and begins to enjoy the luxury that such a life can bring to the table. However, an excessively expensive lifestyle and the vice of gambling plus many bad decisions that the monarchs had made, eventually provoked a great loss of wealth that the French people do not tolerate. The general discontent of the population leads them to assault Versailles.

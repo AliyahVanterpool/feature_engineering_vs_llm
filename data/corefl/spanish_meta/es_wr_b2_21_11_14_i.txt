@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_11_14_I
+Year data collection: 2017
+Placement test score (raw): 40 / 60
+Placement test score (%): 66.7
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2016, 2017
+Stay abroad (months): 9
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 360
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: One young man finds a small child on the road. He tries to place him in a trolley, where another child was as well, although that child's mother saw him and asked the man what was he doing. Then, the man tries to give the child he had found to another man, who placed the child in the same trolley, in which the young man placed him before. The mother sees him, and when a police oficer arrives to the scene, the young man finally carries with the small child. He discovers a paper where "take care of this child" was writte, and that's what he did.

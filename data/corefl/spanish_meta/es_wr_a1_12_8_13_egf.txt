@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_12_8_13_EGF
+Year data collection: 2012
+Placement test score (raw): 31 / 120
+Placement test score (%): 25.8
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 12
+School/University/Institution: IES La Madraza (Granada)
+Major: 
+Year at university/school: 1ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 4
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, one boy with the dog see the frog. At the night The boy and dog sleeping and the frog out to the bottle. At the morning the boy wakeup at he go at see the frog and the frog was not at the boy are sad because the frog escape at night. The boy go out a Fall the Frog in the forest. He look for the deer. The deer push the boy at river. In the river the boy Find the Frog. The Frog go out becuase this foo a family. The frog and the boy wave goodbye.

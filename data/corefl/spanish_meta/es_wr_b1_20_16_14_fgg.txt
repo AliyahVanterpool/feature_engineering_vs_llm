@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_20_16_14_FGG
+Year data collection: 2020
+Placement test score (raw): 30 / 60
+Placement test score (%): 50
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 20
+School/University/Institution: Universidad de Granada
+Major: Filología Clásica
+Year at university/school: 3º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 16
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Cambridge B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: 
+Text: Chaplin is walking on the street and when he's going to smoke, suddenly, he finds a baby who is alone. Chaplin tries to give back the baby to his mother, but he realizes that she isn't his mother. He doesn't want to carry with the baby, for that Chaplin gives the baby to a man who tries to give back again the baby to her mother and after that he disappeares. The mother who isn't the baby's mother thinks that Chaplin putted the baby on her baby's car and she hits Chaplin and give back the baby to Chaplin. When Chaplin has the baby, he finds inside the baby one note that says love and take care of the baby. After reading the note, Chaplin decides to accept the baby.

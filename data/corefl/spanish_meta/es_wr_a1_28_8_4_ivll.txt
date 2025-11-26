@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_28_8_4_IVLL
+Year data collection: 2020
+Placement test score (raw): 15 / 60
+Placement test score (%): 25
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 28
+School/University/Institution: 
+Major: LENGUAS MODERNAS CULTURA Y COMUNICACIÓN
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: C2 (upper advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: C1 (lower advanced)
+Medium: Written
+Task number: 4
+Task title: Famous person
+Writing/audio details: written_online
+Minutes taken to complete the task: 480
+Where the task was done: Outside classroom
+Resources used: 
+Text: I would like to speak about Angela Davis. I really like that person because she  is one of the black authors who considered the intersectional mouvement. How race, gender and economical class can't be separated. However ,  little by little this woman is known in the word and the academies consider her ideas. 
+All my life i tought she was the person who described the concept but instead, it was Kimberlé Williams Crenshaw ( even if few years before other people spoke about that kind of ideas).

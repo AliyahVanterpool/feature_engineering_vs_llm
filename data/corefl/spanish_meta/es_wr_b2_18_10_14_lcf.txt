@@ -1,0 +1,46 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_18_10_14_LCF
+Year data collection: 2020
+Placement test score (raw): 40 / 60
+Placement test score (%): 66.7
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Turismo
+Year at university/school: 1
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom, USA
+Stay abroad (when): 2017
+Stay abroad (months): 2
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: Charles Chaplin was walking in the street, when suddenly he found a baby on the floor along. 
+
+First a police was looking at him in case he did something wrong, so he tried to found a good place for the child.
+After that .he tried to hand the baby to a woman with other child but she got angry and she gave the baby back to him.
+Nobody wanted to keep this baby.
+
+FInally he take the baby and read the note that he or she had saved, which said "Please love and care you this orphan child"

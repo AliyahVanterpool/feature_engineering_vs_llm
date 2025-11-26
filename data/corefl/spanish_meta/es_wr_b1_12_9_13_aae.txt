@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_12_9_13_AAE
+Year data collection: 2012
+Placement test score (raw): 56 / 120
+Placement test score (%): 46.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 12
+School/University/Institution: San Juan de la Cruz
+Major: 
+Year at university/school: 1ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, a boy and his dog look at a frog they have got. When they are sleeping the frog open the vase and it escape. The next morning the boy see tht the frog it isn't here and he's worried. He and the dog go to look for the frog, go to the river and the forest. They look for the frog in a rock, in a branch, in a trunk, but the frog isn't here. They find a deer and it push he and drop to the river with his dog. They find the frog and its family  here and they go to the house with the frog.

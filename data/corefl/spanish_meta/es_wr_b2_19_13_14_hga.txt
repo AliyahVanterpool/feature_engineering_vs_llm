@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_19_13_14_HGA
+Year data collection: 2018
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Filologia inglesa
+Year at university/school: 1
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA, Ireland, Great Britain
+Stay abroad (when): At ages 11, 16, 17 (a few weeks during the samer). At age 18 (whole summer)
+Stay abroad (months): 3
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: 
+Text: This video is about Chaplin, who is a very renowned movie director and actor(specially because his films were soundless). By what I've seen, the plot is about a lonely baby who Chaplin finds in the middle of the street and he starts looking for the possible mother and he gets irritated because he cant get rid of the baby.
+While he was searching for the solution of the new problem that he had found there he noticed that the baby needs love and he decided to take care of him.

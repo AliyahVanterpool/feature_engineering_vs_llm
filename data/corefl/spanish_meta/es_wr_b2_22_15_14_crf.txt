@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_22_15_14_CRF
+Year data collection: 2018
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 22
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 2015
+Stay abroad (months): 9
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Charles Chaplin, walking along the alley, dodges the rubble thrown from the windows. When he hears a baby crying, he looks up at the buildings as if the child had been also thrown out from the windows. Them, he takes the baby and tries to leave him with an old man, but the man refuses to take him. Immediately, he puts the baby with another baby in a carriage, but the mother does not want two babies. Finally, he sits with the baby in a passage and he finds a note left in the baby's clothes, “please care for this orphan child.” He looks at the baby fondly and takes him.

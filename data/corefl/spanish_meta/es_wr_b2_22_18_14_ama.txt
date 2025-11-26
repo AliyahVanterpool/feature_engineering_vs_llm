@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_22_18_14_AMA
+Year data collection: 2020
+Placement test score (raw): 42 / 60
+Placement test score (%): 70
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Grado en Comunicación Audiovisual
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 4
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA
+Stay abroad (when): 2019-2020
+Stay abroad (months): 8
+Language certificates (type and level): Cambridge First Certificate (B2) y TOEFL score 81
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): Mandarin Chinese
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 8
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: The video consists of one of the first scenes of the movie "The kid", one of the most famous movies done by Charles Chaplin. In this scene, Charles Chaplin finds an abandoned child in the middle of the street. Initially, he tries to get rid of him by putting him in the baby carriage of a lady who was walking down the street with her son. However, this lady rejects him with great anger. Next, Chaplin tries to return the boy to where he found him, but a policeman who was passing by there stares at him and he ends up picking up the baby again. Finally, he manages to leave it to a lame man, apparently a homeless man, who decides to leave it again in the lady's baby carriage. When the lady discovers the baby and sees Chaplin go by, she punches him with an umbrella and he has no choice but to pick up the boy again and leave.

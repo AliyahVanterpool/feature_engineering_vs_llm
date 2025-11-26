@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_25_15_14_MCB
+Year data collection: 2020
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 25
+School/University/Institution: Universidad de Granada
+Major: Filología Inglesa
+Year at university/school: 3º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): TOEFL
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 9
+Where the task was done: Outside classroom
+Resources used: 
+Text: The video starts with Chaplin walking and then he stopped to smoke when he found a baby. He thought that the mother was a lady that was passing by but the woman got angry. Then he wanted to left the baby but a police saw him and Chaplin had to keep the baby.  Then Chaplin tricked a man that couldn't walk, making him to stop and held the baby  and while the man was distracted Chaplin ran away very fast. At the the end the man gave the baby to the first woman and she returned the baby to Chaplin with a lot of violence. Finally Chaplin accepted the baby.

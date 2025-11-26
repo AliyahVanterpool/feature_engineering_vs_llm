@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_19_13_13_EOJ
+Year data collection: 2016
+Placement test score (raw): 100 / 120
+Placement test score (%): 83.3
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Filología (excepto Filología Inglesa)
+Year at university/school: 2UNI
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): Danish
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... there was a kid with his dog  siting in front of the bed, looking at a frog in a jar; it was at night so the little boy soon turned off the lights and headed to sleep with his dog on top of him. But what he didn't know it was that, during the night, the frog had escaped from the jar; so when the boy woke up and saw the empty jar in front of him, he decided to go search the  frog outside. He went to the forest with his dog, where he looked and search in th trees, he even got on a top of a big rock, but unfortunately there was a male deer  hiding in some bushes behind it, so the deer took the little boy on his snout and horns and then he dropped him into a pond that was nearby. The poor kid tried his best to get out of the water, and so did his dog. They used a trunk that was close to help them getting out and as soon he leaned over it, he found the frog, and not just the frog, all the frog's family was living in the pond. That's how he realised he had to leave the frog with its family, so he smiled and waved goodbye while heading back home with his dog.

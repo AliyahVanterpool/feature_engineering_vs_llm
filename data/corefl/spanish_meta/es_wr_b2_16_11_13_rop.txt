@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_16_11_13_ROP
+Year data collection: 2012
+Placement test score (raw): 80 / 120
+Placement test score (%): 66.7
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 16
+School/University/Institution: IES San Juan de la Cruz (Úbeda)
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy called Max was playing with his dog and his frog but it was too late so he had to go to bed. While he was sleeping the frog escaped from the vase that it was in. The next morning the frog wasn't in the house, it had left it. Then Max decided to look for his frog with the dog. They went to the forest, but the frog didn't appear. Suddenly they found a deer that push Max and his dog into the water. They swim through a trunk and then they find the frog but it was with his family so Max decided to leave the frogs there and to go home with his dog.

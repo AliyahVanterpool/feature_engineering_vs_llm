@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_21_10_3_MJM
+Year data collection: 2019
+Placement test score (raw): 10 / 60
+Placement test score (%): 16.7
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Marketing
+Year at university/school: 4°
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 6
+Where the task was done: Inside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The last movie I saw was 'Mia and the white lion'. It was a girl who grows up caring for a little lion and when she became an adult, Mia wanted to save him from the hunters.
+Mia and her family lived in the Sahara, and try to protect the lions because they are in danger of extinction but her father decides to sell one of his lions to poachers to get money and continue with the lion shelter. When Mia becomes aware of what her father was going to do, she flees with the lion to take him to a protected reserve.

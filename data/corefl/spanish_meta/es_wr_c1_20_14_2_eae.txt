@@ -1,0 +1,43 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_20_14_2_EAE
+Year data collection: 2017
+Placement test score (raw): 49 / 60
+Placement test score (%): 81.7
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad de Valladolid
+Major: Estudios Ingleses
+Year at university/school: 3º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 2
+Task title: Famous person
+Writing/audio details: written_online
+Minutes taken to complete the task: 30
+Where the task was done: Outside classroom
+Resources used: 
+Text: The famous person I have choosen to write about is Lin-Manuel Miranda. He is the puerto rican mastermind behind the Broadway hit "Hamilton" (2015) , which he wrote and produced. He also was part of the cast for a whole year, playing the lead role of Alexander Hamilton. 
+Appart from "Hamilton", Miranda has written, produced and starred another musical: "In the heights" (2008), which tells a story about the life of the latino communities in New York, a subject he is very familiar with.
+Prof of his outstanding talent is the fact that both of these musicals own a Tony award in the category of "best musical of the year". In fact, "Hamilton" beat an historic record in last year's Tonys ceremony, winning 14 of the awards. 
+Besides original musicals, Lin has also written music for other proyects. His latest is Disney's new animation movie "Moana" (2016) (titled "Vaiana" in most European contries due to copyright issues), for which he wrote all the songs.

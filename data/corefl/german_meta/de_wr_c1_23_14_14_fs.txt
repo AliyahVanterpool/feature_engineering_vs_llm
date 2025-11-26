@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C1_23_14_14_FS
+Year data collection: 2019
+Placement test score (raw): 53 / 60
+Placement test score (%): 88.3
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 23
+School/University/Institution: Universität Bremen
+Major: 
+Year at university/school: 
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA
+Stay abroad (when): 2014
+Stay abroad (months): 2
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): Spanish
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 30
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: The protagonist walks along a dusty alleyway as he gets struck by construction waste; he lights a cigarette and sees a baby laying on the ground. As he picks up the baby, he sees a woman with a pram and wants to give her the baby, but she starts to have a go at him for putting the baby in her pram. The protagonist then takes the baby and lays it back on the ground while a police officer watches him and intervenes, he then picks up the baby again, to give it to a man with a walking stick, pretending he would need to do up his shoelaces but instead running away. The man puts the baby in the same pram as the protagonist before and leaves.  The woman spots the protagonist again running after him, hitting him to drag him back to take the baby. Not knowing what to do, he sits down and contemplates to throw the baby down the sewer, instead, he searches the baby where he finds a letter that states "love and care for this orphan child", taking this into account the protagonist stands up with the baby and leaves.

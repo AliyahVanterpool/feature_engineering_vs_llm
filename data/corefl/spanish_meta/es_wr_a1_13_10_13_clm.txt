@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_13_10_13_CLM
+Year data collection: 2013
+Placement test score (raw): 23 / 120
+Placement test score (%): 19.2
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 13
+School/University/Institution: IES Virgen de las Nieves
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... the boy Juan find a dog, the dog was a beautiful friend for him and the boy have a other pet is a frog, when the boy sleep in her room, the frog running in the house and she went to a street. In the morning the boy is worried because he don't find her frog and he running an shout:"frog can hear". he look in the tree and, he don't see a frog, the dog too running with the boy. The boy cry and cry, the frog went to the boy and the boy is very very happy, the frog never running to the street.

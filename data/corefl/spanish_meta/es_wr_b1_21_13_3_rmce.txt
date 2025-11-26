@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_21_13_3_RMCE
+Year data collection: 2019
+Placement test score (raw): 39 / 60
+Placement test score (%): 65
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The last film that I watched was the newest version of the Joker. We can see a man who lives with his ancient and sick mother. This man is called Arthur and he is ignored by the society. He has a curious work, he works as a rent clown because he has a medical disorder that makes him laugh in inappropriate situations. Throughout the film, there exist multiple and unfairly situations in which Arthut acts in a violent way.

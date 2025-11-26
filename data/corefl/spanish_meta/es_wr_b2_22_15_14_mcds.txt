@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_22_15_14_MCDS
+Year data collection: 2020
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): PET Certificate (B1)
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Chaplin is walking down the street and suddenly he finds an abandoned baby. At first he thinks that the baby's mother is a woman that accidentally walks near there. He gives her the baby but the baby wasn't hers. After that Chaplin decides to leave the baby where he found it but a policeman sees him and runs away with the baby.
+Then Chaplin tries to give the baby to an old man. This man leaves the baby on the pram that belongs to the woman mentioned before. Eventually, the baby comes back with Chaplin and he realizes by reading a note that the baby is an orphan and leaves the scene with the baby.

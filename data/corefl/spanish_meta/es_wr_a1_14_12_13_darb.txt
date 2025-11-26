@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_14_12_13_DARB
+Year data collection: 2012
+Placement test score (raw): 19 / 120
+Placement test score (%): 15.8
+Proficiency: A1 (lower beginner)
+Sex: Male
+Age: 14
+School/University/Institution: IES Hermenegildo Lanz
+Major: 
+Year at university/school: 1ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 2
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A1 (lower beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A1 (lower beginner)
+Proficiency (self-assessment) writing: A1 (lower beginner)
+Proficiency (self-assessment): 1 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: Trollencio catch a frog. In the night the frog escaped. Trollencio is worried. Trollencio and her dog Fuckencio walking in the yermo capital, but they are find begimo but they are kill begimo with penknife but they are look for frog. Trollencio is very worried. Trollencio was hungry. He kill her dog and eat her meat but is not enough. Trollencio died because he hungry.

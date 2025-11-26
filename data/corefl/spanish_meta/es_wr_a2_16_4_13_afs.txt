@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_16_4_13_AFS
+Year data collection: 2012
+Placement test score (raw): 46 / 120
+Placement test score (%): 38.3
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 16
+School/University/Institution: IES Santa Catalina de Alejandría (Jaén)
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 12
+Years studying English: 4
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A1 (lower beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A1 (lower beginner)
+Proficiency (self-assessment) writing: A1 (lower beginner)
+Proficiency (self-assessment): 1 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,  a boy was playing with his frog and his dog. Then the frog escaped and the child shouted. After, the child went to the forest and started to looking for it. Finally, the child was pushed by a deer and he fell into the river. Fortunately, he found a trunk and he saved his lije and he left the frog inside the water

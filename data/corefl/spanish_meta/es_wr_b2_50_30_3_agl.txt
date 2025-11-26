@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_50_30_3_AGL
+Year data collection: 2017
+Placement test score (raw): 43 / 60
+Placement test score (%): 71.7
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 50
+School/University/Institution: uned
+Major: Grado en Estudios Ingleses
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 20
+Years studying English: 30
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): TOEIC B2
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 12
+Where the task was done: Outside classroom
+Resources used: Spellchecker
+Text: The name of the film is A Street Cat named Bob. This is the story of James, who was following a treatment in order to get over his addiction to heroine.  One night he found an abandoned little cat.  The cat was injured and James took care of him despite his own situation, because he lived in the streets of London, playing guitar for some pennies.   During the film, James helped Bob and Bob helped James.  Both found a friend and a way to get a better life.  At the end of the film, James and Bob reached the fame when an editor proposes James to write a book telling their story.

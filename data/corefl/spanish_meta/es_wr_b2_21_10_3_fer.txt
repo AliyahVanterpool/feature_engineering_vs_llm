@@ -1,0 +1,44 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_21_10_3_FER
+Year data collection: 2019
+Placement test score (raw): 40 / 60
+Placement test score (%): 66.7
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Filología Inglesa
+Year at university/school: 4° Curso
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 11
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Ireland
+Stay abroad (when): 2018-2019
+Stay abroad (months): 9
+Language certificates (type and level): First Certificate (B2)
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 12
+Where the task was done: Outside classroom
+Resources used: 
+Text: It has been a while since the last time I watched a film, but the last one I remember was a spanish comedy film whose title I do not remember.
+ It was about a huge family, composed by a house woman and her husband and his six children. So far in the family, the person who was always in charge of taking care of the children and their affaires was the mother, whereas the family father was an informatic who was the one that brought home the bacon.
+ Later in the film, the woman told her husband to travel abroad together in lrder to celebrate their aniversary, but in the last moment her husband told her that he could not afford going with her because of his work. This really made her upset and she went on travel with her friend, telling her husband that he should be now in charge of the children (he did not complain about that).
+ The thing is that once she was already abroad and the family father was in charge of the family alone, he realised that it wasn't as easy as he imagined. He had quite a lot of problems trying to compaginate his work with his children affaires, and although he tried his best to do it, he finally had to quit from his work to take care of them in the right way.
+ When his wife came back from the trip they had changed their roles inside the family, since from that moment the father was ghe one in charge of the children and the mother was focused on her new work and bringing money to home.

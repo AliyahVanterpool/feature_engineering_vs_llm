@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B2_21_11_13_JS
+Year data collection: 2016
+Placement test score (raw): 45 / 60
+Placement test score (%): 75
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Bremen
+Major: BA English Speaking Cultures, Teacher Training: English
+Year at university/school: 1st year undergraduate
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): Spanish
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 
+Where the task was done: Inside classroom
+Resources used: 
+Text: One day during the night, a boy and his dog sit in the child's room and observe a frog in a jar. Later, the boy and the dog go to sleep. Then the frog climbs out of his jar and disappears. When the boy and the dog wake up in the morning, they find the empty jar and start searching for the frog. They go outside, yelling after the frog. The boy even climbs on trees and rocks in order to find him. He climbs onto a branch from a tree which is in reality the antlers of a stag. The stag is caught by surprise and reacts by throwing the boy and the dog off a cliff. Both fall into a small lake and get out unharmed. Suddenly, the boy and the dog discover the frog. The frog found his family and, hence, the boy and the dog leave the frog in the forest with his famiy. They boy is happy for the frog because he has a family on his own and waves while walking home again.

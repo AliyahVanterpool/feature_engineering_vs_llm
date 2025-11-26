@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_22_17_14_LP
+Year data collection: 2019
+Placement test score (raw): 10 / 60
+Placement test score (%): 16.7
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad Complutense de Madrid
+Major: Educación Infantil
+Year at university/school: 3
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 17
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 300
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English), Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: Charles Chaplin is walking, and suddenly they throw things at him from a house and then he gets rubbish. Next, he finds a baby on the floor and he decides to give the baby a woman and the woman tells him that it is not her baby. So that, he takes the baby and he gives him to a man. The man  doesn't find Charles Chaplin and leaves the baby in the car of the first lady.
+The lady to see the baby again, sticks to Charles and tells a Policeman what happened. 
+Finally, Charles Chaplin stays with the baby.

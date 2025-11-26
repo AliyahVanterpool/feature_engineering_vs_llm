@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C2_18_9_14_LB
+Year data collection: 2018
+Placement test score (raw): 56 / 60
+Placement test score (%): 93.3
+Proficiency: C2 (upper advanced)
+Sex: Male
+Age: 18
+School/University/Institution: Universität Bremen
+Major: 2
+Year at university/school: Chemie, English
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 9
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: C1 (lower advanced)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: The clip taken from a Charles Chaplin movie starts off with Charles Chaplin walking slowly through the streets until he barely avoids litter that is being dumped down from a window above. After this he notices a baby abandoned in the streets and picks it up with the intention to find the mother. After several attempts of trying to get rid of the baby, he finally gives up and finds himself sitting on the sidewalk with the baby in hand. After a short time, he sees a note left behind in the bundle around the newborn asking the finder to take care of it which he decides to do.

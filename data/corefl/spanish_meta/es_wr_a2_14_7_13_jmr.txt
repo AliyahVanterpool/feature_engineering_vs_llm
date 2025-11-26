@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_14_7_13_JMR
+Year data collection: 2012
+Placement test score (raw): 46 / 120
+Placement test score (%): 38.3
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 14
+School/University/Institution: IES San Juan de la Cruz (Úbeda)
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 7
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... Peter has had a big green frog. The frog has lived in a vase too small for it. Peter has had a dog too. A night, the frog escaped and on the next day, Peter looked at the vase and he was very worried and he and his dog went to look for the frog. They went to the forest, in the trees, on the rocks, under the rocks... but they didn't find it. Peter woke up a sleeped deer. The deer attacked him and Peter and his dog jump to the river.   Fortunately, they found the frog in the river. The frog lived there with her family and everybody were happy. The End.

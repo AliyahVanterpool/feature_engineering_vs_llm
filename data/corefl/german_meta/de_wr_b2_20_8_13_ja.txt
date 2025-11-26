@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B2_20_8_13_JA
+Year data collection: 2016
+Placement test score (raw): 46 / 60
+Placement test score (%): 76.7
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 20
+School/University/Institution: Bremen
+Major: BA Teaching: Art, Media, Aesthetics
+Year at university/school: 1st year undergraduate
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 13
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA
+Stay abroad (when): 
+Stay abroad (months): 10
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): Spanish, Turkish
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_online
+Minutes taken to complete the task: 
+Where the task was done: Inside classroom
+Resources used: 
+Text: Once upon a time a little boy and his dog found a frog. The boy decided to make it their pet by taking it home and putting it into a small glas jar. Every night the boy and the dog were watching the frog until they fell asleep, but one night, when both of them were asleep, the frog managed to escape. When the boy and his dog woke up and noticed that the frog was gone they were desperate and decided to go out into the forest and look for him. After hours of searching all over the forest they still couldn't find the frog. They stepped on rocks, climbed on trees and even got to know other animals living in the forest. One of those animals was a deer. When the boy climbed on the deer's back looking for the frog it pushed him and his dog of an edge. The puddle of mud they fell in was right next to a fallen tree where they coincidentally found the frog and his whole family. The boy knew he couldn't take all of them and especially not the father, so he decided to take one of the smaller ones to take home with him and raise it.

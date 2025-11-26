@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_15_10_13_PPV
+Year data collection: 2012
+Placement test score (raw): 56 / 120
+Placement test score (%): 46.7
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 15
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: A boy, a dog, a frog and a deer: A night one boy and his dog look at a frog in his bedroom. When the boy sleep with his dog, in his bed, the frog obtain escape. Next morning the boy is worried because his frog have obtained escape. The boy start to looks for his frog in the forest. The boy shout very loud but his frog doesn't listen. He looks for into a tree but here, there isn't anything. He is in a rock and shout for find a his frog. While he hold a branch one deer push him a river. He and his dog see a family of frog on a trunk and they wave goodbue.

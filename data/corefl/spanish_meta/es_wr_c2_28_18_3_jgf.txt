@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_28_18_3_JGF
+Year data collection: 2019
+Placement test score (raw): 55 / 60
+Placement test score (%): 91.7
+Proficiency: C2 (upper advanced)
+Sex: Male
+Age: 28
+School/University/Institution: Universidad de Sevilla
+Major: Grado en Estudios Ingleses
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 10
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2012-2013
+Stay abroad (months): 8
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 3
+Where the task was done: Outside classroom
+Resources used: 
+Text: "Call me by your Name" is a film by an Italian director. At first, I had no intention of watching the film, since the drama genre is not what I really enjoy. However, after being aware of all the positive criticism and how inspiring it was for some of my colleagues and close friends, I decided (and I don't regret) to watch it. Indeed it makes you see the theme of love in a different way from what we are used to. Thought-provoking plot and stunning interpretation by its lead actor, a teenager who falls in homosexual love with an intern student that his father has brought home for the summer holidays. Uncertainty, passion and how natural love in any of its occurrences is are the engine of the film.

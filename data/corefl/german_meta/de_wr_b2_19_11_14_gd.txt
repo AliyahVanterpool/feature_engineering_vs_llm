@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B2_19_11_14_GD
+Year data collection: 2018
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 19
+School/University/Institution: Universität Bremen
+Major: B.A./LA
+Year at university/school: Englisch/Politik
+L1: German
+Father's native language: German
+Mother's native language: Turkish
+Languages spoken at home: German
+Age of exposure to English: 8
+Years studying English: 11
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): Turkish
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: 
+Text: In the video the famous actor Charlie Chaplin walks down a alley, while people throw things, such as bricks out of their window and hit him. Afterwards Chaplin lights a cigarette and smokes, until he sees a baby lying on the floor. While he tries to find the parents of the baby, he gets admonished by a woman with a baby buggy and two police officers. Finally, he ends up finding a note in the blanket of the baby, in which the finder of the baby is asked to take care of it. Chaplin takes the baby, walks away and the video ends.

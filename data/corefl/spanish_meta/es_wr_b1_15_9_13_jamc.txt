@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_15_9_13_JAMC
+Year data collection: 2012
+Placement test score (raw): 60 / 120
+Placement test score (%): 50
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 15
+School/University/Institution: IES Santísima Trinidad (Baeza) (BAEZA)
+Major: 
+Year at university/school: 4ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... A boy and his dog were watching a frog inside a vase but It was late and the boy had to go to sleep. During the period of time that the boy and the dog were sleeping the frog scaped. When the dog and the boy got carry that the frog scape they went to some places in the forest like a big tree  or a big rack until a deer hit then to a  lake; but In this lake they saw the frog between other frogs. So they recovered the frog and went to the house.

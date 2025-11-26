@@ -1,0 +1,43 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_24_16_3_AOS
+Year data collection: 2019
+Placement test score (raw): 50 / 60
+Placement test score (%): 83.3
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 24
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Cuarto
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 16
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Inside classroom
+Resources used: 
+Text: The film I have watched recently is called The butterfly effect. It tells the story of a twenty year old univerity student called Evan who suffers from memory problems, and struggles to remember many things from his past. 
+His issues began when he was just a child, and continued intermittently throught his teen years up t o adulthood. He was taken to many specialists, and they diagnosted Evan with the same ilness as his father, who was thought to be sort of mad.
+He finds super natural way to remember his past and to fix his memory illness. However this leads him to huge dilemas, since it affects his family and most beloved ones to catrastrophic consequences, including the girl he loves.
+At the end, Evan manages to use this supernatural power in a good way, to fix his life, and his memory illness.

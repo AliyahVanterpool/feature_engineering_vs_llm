@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_18_3_14_PAMM
+Year data collection: 2020
+Placement test score (raw): 23 / 60
+Placement test score (%): 38.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Turismo
+Year at university/school: Primer año de carrera
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 15
+Years studying English: 3
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 120
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English), Grammar book
+Text: Charles Chaplin is walking when he finds an abandoned child, later he thinks it belongs to a woman who was walking her baby in her stroller, however the woman tells him that this child is not hers. As the baby is not the lady's, Chaplin puts it back in its place but a policeman sees it and says that he cannot abandon it.  Then he finds an older man and cheats on him by giving him the child then this older man gives the child to the lady and the lady thinks that it was Charles Chaplin again so he beats him.  In the end, Charles Chaplin gives up and decides to keep the baby when he sees a note from his mother telling him to love him.

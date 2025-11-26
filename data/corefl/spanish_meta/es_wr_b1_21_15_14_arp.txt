@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_21_15_14_ARP
+Year data collection: 2018
+Placement test score (raw): 35 / 60
+Placement test score (%): 58.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2017-2018
+Stay abroad (months): 9
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): German, French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Inside classroom
+Resources used: 
+Text: Charles Chaplin was taking a walk when suddenly something smashed his head and discovered a baby lying on the floor. He tried to look for the baby's mother, but without results until Chaplin saw a woman with a baby and decided to put the one he found there too. The woman realised it and warned the police, so he took the new born and tried to fool an old man walking to keep him. Finally, the police discovered him and so he kept the baby.

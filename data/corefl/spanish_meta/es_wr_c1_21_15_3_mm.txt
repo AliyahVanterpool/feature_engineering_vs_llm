@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_21_15_3_MM
+Year data collection: 2019
+Placement test score (raw): 50 / 60
+Placement test score (%): 83.3
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Arabic
+Mother's native language: Arabic
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): Arabic, French, Portuguese
+Proficiency (self-assessment) in additional language speaking: C2 (upper advanced)
+Proficiency (self-assessment) in additional language listening: C2 (upper advanced)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Inside classroom
+Resources used: Spellchecker
+Text: the last movie I saw was "to kill a mockingbird". It's about Tom Robison, a black man who has been falsely accused of raping a white girl. They go to trial and the jury finds him guilty despite all the evidences provided by his defendant, Atticus. Moreover, the title "to kill a mockingbird" is related to the character Tom because killing this kind of bird means to end with vulnerability and innocence, something that Tom showed during the whole trial. To sum up, the film shows how the black community was being persecuted in the 1930s in the United States.

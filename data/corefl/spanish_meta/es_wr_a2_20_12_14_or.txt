@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_20_12_14_OR
+Year data collection: 2019
+Placement test score (raw): 24 / 60
+Placement test score (%): 40
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad Complutense de Madrid
+Major: MAGISTERIO INFANTIL
+Year at university/school: GRADO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 18
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Charles is walking down the street when something falls out of the sky, then he decides to light a cigarette. He lights it with his shoe. He keeps walking and he find a baby. He wants to get rid of him, he leaves it to a lady in the car, he leaves it in the floor, he gives it to a man  but he doesn't get it. He end up sitting on the sidewalk and think about throwing it down the sewer. However,  he finds a note in the baby, smiles and decides to keep it.

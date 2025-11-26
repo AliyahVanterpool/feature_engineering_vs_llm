@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_22_19_14_FMAM
+Year data collection: 2018
+Placement test score (raw): 21 / 60
+Placement test score (%): 35
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: filologia hispanica
+Year at university/school: 2
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 0
+Years studying English: 19
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): Korean
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: 
+Text: Chaplin found a baby in the floor,he take him in his arms and tried to find the babys mom ,after he sam a woman he gave the baby to her but she was very angry.He took the baby in his arms again and try to find his mom.After he realised the mom is not there he gave the baby to a men,after that the men give the baby to a woman but she was angry so he finally put in the floor.Chaplin tried to hide the baby from the pólice but he saw a paper in the babys clothes.After Chaplin rode the letter he realised the baby is alone so decided to care him.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_12_6_13_ACC
+Year data collection: 2012
+Placement test score (raw): 25 / 120
+Placement test score (%): 20.8
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 12
+School/University/Institution: IES La Madraza (Granada)
+Major: 
+Year at university/school: 1ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 6
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, a boy is in his room with his frog. They are loking a frog. The boy is sleeping and the frog is scape. When was the morning the boy is wake up and look the frog and does't is. The boy and his dog go to look for. The boy fall on the water and his dog is save and the end look a frog with his children.

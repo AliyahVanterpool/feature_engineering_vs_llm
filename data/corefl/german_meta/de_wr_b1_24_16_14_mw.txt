@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_B1_24_16_14_MW
+Year data collection: 2018
+Placement test score (raw): 39 / 60
+Placement test score (%): 65
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 24
+School/University/Institution: Universität Bremen
+Major: Sprachwissenschaften
+Year at university/school: Germanistik und English-Speaking-Cultures
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 8
+Years studying English: 16
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): Spanish
+Proficiency (self-assessment) in additional language speaking: C2 (upper advanced)
+Proficiency (self-assessment) in additional language listening: C2 (upper advanced)
+Proficiency (self-assessment) in additional language reading: C2 (upper advanced)
+Proficiency (self-assessment) in additional language writing: C1 (lower advanced)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: 
+Text: In this video "The boy, the kid" by Charles Chaplin is a men who is walking down a street and finds a baby wrapped up in blankets. He is trying to find the parents or just the mother of this baby. After trying to get the baby in to a carrier of a women, the women refuses the baby, that this is not her baby. Charles Chaplin is walking down the street and is getting involved with a police officer by trying to get rit of the baby on the street. He is walking around and giving the baby to an old men. At the end Charles Chaplin is keeping the baby.

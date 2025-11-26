@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_14_9_13_JMS
+Year data collection: 2013
+Placement test score (raw): 40 / 120
+Placement test score (%): 33.3
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 14
+School/University/Institution: IES Virgen de las Nieves
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy called Tommy bought a frog. Tommy live in a city in England called Southampton. The frog was in a pet shop in a village next to Southampton, the frog was adapted quickly to the city. Tommy had the frog in a bottle; he caught the bottle and the frog, and he was run by the long streets of the city. One day, the boy went to the forest and the frog jumped of the bottle and go away. Tommy tried to find but he went to Southampton without the frog. His dog, a foxterrier was in the house, YES, he as here, he doesn't go away and the boy forgot the frog.

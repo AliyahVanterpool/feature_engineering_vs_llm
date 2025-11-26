@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_23_18_3_POF
+Year data collection: 2019
+Placement test score (raw): 50 / 60
+Placement test score (%): 83.3
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 23
+School/University/Institution: Universidad de Sevilla
+Major: Grado en Traducción e Interpretación (inglés) y Doble Máster en Estudios Lingüísticos, Literarios y Culturales y Educación Secundaria (inglés)
+Year at university/school: Primer y último año de máster
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom, USA
+Stay abroad (when): UK 2015-16, USA 2017-18
+Stay abroad (months): 19
+Language certificates (type and level): Proficiency (C2)
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 6 / 6
+Additional foreign language(s): French, Italian, German
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: C1 (lower advanced)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I saw was "¿A quién te llevarías a una isla desierta?". It is about the life of a group of young people. Apparently, there are simply 3 flatmates and the girlfriend of one of them. However, when they start playing the game that entitles the film, some secrets are discovered, and their lives are more related than firstly expected. The two boys had a sexual affair although they were secretly in love and the girl who was the third flatmate was also in love with one of the guys. Finally, after a strong discussion, the current lives of some of them are presented.

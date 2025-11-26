@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_21_15_3_GO
+Year data collection: 2019
+Placement test score (raw): 53 / 60
+Placement test score (%): 88.3
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Marketing e Investigación de Mercados
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Australia
+Stay abroad (when): 2014
+Stay abroad (months): 6
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Inside classroom
+Resources used: 
+Text: The most recent film I've seen is Parasite. It revolves around a poor korean family, they don't have a job and are having financial issues. The oldest son starts working as an english teacher for a high-class family and tricks the family into also hiring her sister, telling them she's just the friend of a friend who studied in the United States and has profound knowledge about children psychology and art. They also find the way to get rid of the rich family's driver and house assistant so their parents, camouflaged as strangers, can also work there. Everything seems to be going well but one night, the previous house assistant appears in the house and chaos ensues.

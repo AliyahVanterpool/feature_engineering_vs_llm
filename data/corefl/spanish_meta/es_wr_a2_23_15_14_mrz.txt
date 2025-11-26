@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_23_15_14_MRZ
+Year data collection: 2017
+Placement test score (raw): 29 / 60
+Placement test score (%): 48.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 23
+School/University/Institution: Universidad de Granada
+Major: Psicologia
+Year at university/school: Acabada
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): Scotland
+Stay abroad (when): 2015
+Stay abroad (months): 2
+Language certificates (type and level): First Certificate
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Inside classroom
+Resources used: 
+Text: One day, there was a homeless man (Charles Chaplin) on a destroyed building when he found a baby on the floor, the baby was alone so the man tried to figure out where was his mum. When he started looking for the mum a woman comes around with another baby so the man thinks that is her baby and bring him to her, but it was not, so he thinks about put him back to the floor. At the moment when he was going to do so, a police officer appears and he change his mind and give it to an old man at the street. Finally the baby comes back to the man and he decides to keep him and love him.

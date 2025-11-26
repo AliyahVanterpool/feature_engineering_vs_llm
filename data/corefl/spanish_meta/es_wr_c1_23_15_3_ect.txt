@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C1_23_15_3_ECT
+Year data collection: 2019
+Placement test score (raw): 54 / 60
+Placement test score (%): 90
+Proficiency: C1 (lower advanced)
+Sex: Female
+Age: 23
+School/University/Institution: UAQ
+Major: Lingüística
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): USA
+Stay abroad (when): 2019
+Stay abroad (months): 6
+Language certificates (type and level): Toefl (111/120) avanzado
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): Portuguese
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: The day before yesterday I watched About Time with a friend. I must say this is a lovely movie, I completely recommend it. It’s about a guy who discovers he can time travel, and he uses his powers to conquer the love of his life. Sometimes he’s a little bit silly and doesn’t foresee the consequences to some of his travels, but overall it gets the viewer really involved with him and his life. I would also like to mention that this movie is not only about love, but is also about family, friendship and living your life the best way possible.

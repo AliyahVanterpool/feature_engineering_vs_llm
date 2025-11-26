@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_13_8_13_AEG
+Year data collection: 2012
+Placement test score (raw): 70 / 120
+Placement test score (%): 58.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 13
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 1.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: Bob had got two pets: a frog and a dog. One day, when he went to sleep, the frog escaped from its vase. When he woke up, he looked the vase, but the frog wasn't there. He looked for the frog in the forest. He climbed the trees, he called the frog, he looked on a deer... The deer throw him to the river. When he fell, he found a trunk. He catched it and in the trunk he saw a family of frogs. He get one of them and he wave goodbye of the others. It wasn't his frog, but he had a new pet.

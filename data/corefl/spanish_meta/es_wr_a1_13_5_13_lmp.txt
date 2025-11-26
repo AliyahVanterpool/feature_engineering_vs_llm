@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_13_5_13_LMP
+Year data collection: 2012
+Placement test score (raw): 19 / 120
+Placement test score (%): 15.8
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 13
+School/University/Institution: IES San Juan de la Cruz (Úbeda)
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 5
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy has got a frog in a vase. At night the boy went to sleep and the frog escaped. In the morning the boy looked out at the forest for look for a frog. The boy shout to frog. He look for it under the tree, in the rock... Suddenly a deer push the boy and he called in the river. The boy put his hands in a trunk and the trunk brought the boy.

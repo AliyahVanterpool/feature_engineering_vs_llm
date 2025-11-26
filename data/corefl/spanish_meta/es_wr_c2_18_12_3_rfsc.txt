@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_18_12_3_RFSC
+Year data collection: 2019
+Placement test score (raw): 55 / 60
+Placement test score (%): 91.7
+Proficiency: C2 (upper advanced)
+Sex: Male
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Estudios ingleses
+Year at university/school: segundo
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Ninguno
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: 
+Text: Many people are separated after a certain 'skill' they excell in after a certain age. Those who excell at more than one predetermined skill are hunted and killed, as that would disrupt the balance of society. As the film goes on, we find out each skill is controlled against their will to enforce this 'balance' and to protect the leader of this society. The film ends with the killing of this leader.

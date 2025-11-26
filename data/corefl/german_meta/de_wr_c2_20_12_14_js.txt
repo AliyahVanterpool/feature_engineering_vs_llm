@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C2_20_12_14_JS
+Year data collection: 2020
+Placement test score (raw): 55 / 60
+Placement test score (%): 91.7
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 20
+School/University/Institution: Universität Bremen
+Major: 
+Year at university/school: 
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 8
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 2
+Where the task was done: Outside classroom
+Resources used: 
+Text: Chaplin finds a lone baby in the streets and wonders where it came from. He sees a mother and thinks this orphan child must be hers and tries to give it back to her, but she is insistent that it is not her child. Chaplin then tries to give the baby to a stranger but the police sees him and makes sure that he keeps it. In the end, Chaplin sits by the street and thinks about leaving the baby behind, but he finds a letter addressed to whoever finds the baby saying they should love and care for the child, which he decides to do.

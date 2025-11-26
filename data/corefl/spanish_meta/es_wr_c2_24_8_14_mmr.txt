@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_C2_24_8_14_MMR
+Year data collection: 2018
+Placement test score (raw): 56 / 60
+Placement test score (%): 93.3
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 24
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2015-2016
+Stay abroad (months): 9
+Language certificates (type and level): C2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 5.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: We see Charlie Chaplin walking through a rough neighborhood when he discovers a baby amongst the trashcans. He then proceeds to give it to a woman with a baby stroller. When she angrily tells him that the baby is not hers, Charlie tries to put the baby back where he found it. After a series of misunderstandings that includes an altercation with a policeman, he realizes (via a note found inside the baby's blanket) that the kid is an orphan. At the end, he decides to care for the infant.

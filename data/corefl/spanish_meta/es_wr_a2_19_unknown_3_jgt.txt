@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_19_Unknown_3_JGT
+Year data collection: 2016
+Placement test score (raw): 42 / 120
+Placement test score (%): 35
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Filología (excepto Filología Inglesa)
+Year at university/school: 2UNI
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 0
+Years studying English: 
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A1 (lower beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: The last film that I remember have seen was Hannibal. The film starts when the family of Hannibal Lecter was in danger because a group of Second War World's assasins was around their rural house. Then, the Hannibal's family, except his sister, died in a terrible accident when a fly crashed near of their house. Hannibal only was a child, and he didn't avoid that the assasins ate his sister for survive.
+Many years late, Hannibal made his revenge killing one by one all the members of that group of assasins.

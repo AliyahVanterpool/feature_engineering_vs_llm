@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_20_14_14_IPG
+Year data collection: 2021
+Placement test score (raw): 41 / 60
+Placement test score (%): 68.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad de Granada/Universidad del País Vasco
+Major: Estudios Ingleses
+Year at university/school: 3
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 7
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): Basque
+Proficiency (self-assessment) in additional language speaking: C2 (upper advanced)
+Proficiency (self-assessment) in additional language listening: C2 (upper advanced)
+Proficiency (self-assessment) in additional language reading: C2 (upper advanced)
+Proficiency (self-assessment) in additional language writing: C2 (upper advanced)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 30
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Charles Chaplin is walking down the street when he suddenly finds a baby. He doesn't know where that baby comes from, he takes the baby and tries to keep him in a child's car of another person. When that person notices it, she tells her to get the baby out of the car. After that, Chaplin abandons the baby in a corner. When he is getting out of that place, a policeman comes and tells him to take the baby, because it would be an abandonment. Soon after, he gives the baby to another person, which stores the baby in a child's car of the previous woman, the woman gives the child back to the man and the man gives it back to Chaplin. Chaplin sits in the street with the child and reads a note that the child has. The note says: 'love and live for this orphan child'. Chaplin laughs and he goes with the baby.

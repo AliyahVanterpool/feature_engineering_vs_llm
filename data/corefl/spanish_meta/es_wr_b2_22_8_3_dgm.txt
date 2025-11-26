@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_22_8_3_DGM
+Year data collection: 2019
+Placement test score (raw): 43 / 60
+Placement test score (%): 71.7
+Proficiency: B2 (upper intermediate)
+Sex: Male
+Age: 22
+School/University/Institution: Universidad de Murcia
+Major: Grado en Traducción e Interpretación
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 14
+Years studying English: 8
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First Certificate (B2)
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: C1 (lower advanced)
+Proficiency (self-assessment) in additional language listening: C1 (lower advanced)
+Proficiency (self-assessment) in additional language reading: C1 (lower advanced)
+Proficiency (self-assessment) in additional language writing: C1 (lower advanced)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English), Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: On last Thursday I watched the new film "Joker". This movie tells us about the origins of the mighty villain of the "Batman" series in a new and more realistic way, critizising our individualistic and capitalist society. It has been massively acclaimed by the audience and the critics. In my view it has been enormously overrated, though. I am not meaning it is a 'bad' story at all, but the rates this film is reaching in portals such as FilmAffinity are incomprenhensible. I am far from being a professional critic but I am sure the vast majority of the people who watched "Joker" would agree with me if I say it wasn't one of the best movies ever made, and those rates on the Internet are claiming so.

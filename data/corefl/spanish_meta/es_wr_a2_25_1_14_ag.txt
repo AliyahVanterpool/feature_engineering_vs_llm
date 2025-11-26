@@ -1,0 +1,45 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_25_1_14_AG
+Year data collection: 2018
+Placement test score (raw): 20 / 60
+Placement test score (%): 33.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 25
+School/University/Institution: Universidad Complutense de Madrid
+Major: Grado en Magisterio Infantil
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 1
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 40
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English), Spellchecker
+Text: Chaplin found a baby and he decided to look the baby's family. 
+First, he found a woman with a baby carriage but she wasn't his mother.
+Then, Chaplin left the baby at the same place where he found, but a policeman saw him.
+Also, Chaplin gave the baby to a man and he went away.
+The man put the baby at the same baby carriage and the woman saw chaplin again and she hit him.
+Finally, Chaplin decided adopt the baby.

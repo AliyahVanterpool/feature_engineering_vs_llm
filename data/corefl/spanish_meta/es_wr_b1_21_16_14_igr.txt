@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_21_16_14_IGR
+Year data collection: 2021
+Placement test score (raw): 30 / 60
+Placement test score (%): 50
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Grado en información y documentación
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 16
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Ninguno
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 23
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: In this video we can see Charles Chaplin walking in the street. He is smoking when he find a baby dropped in front of a building. Charles try to leave him with a woman but she doesn't want him. Then he gives the kid to a man that turn the baby to the woman in her baby carriage. Woman says what happened to a policeman and Charles takes the kid with him. He sits down in a pavement with baby in his arms and he finds a note where it puts: "Please love and care for this orphan child"

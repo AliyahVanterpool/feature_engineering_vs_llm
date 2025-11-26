@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_17_9_13_ICT
+Year data collection: 2012
+Placement test score (raw): 47 / 120
+Placement test score (%): 39.2
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 17
+School/University/Institution: IES San Juan de la Cruz (Úbeda)
+Major: 
+Year at university/school: 1BACH
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... a boy called John who had a frog went to bed and while he was asleep with his dog, the frog escaped. When the boy woke up and he didn't see his frog he went to the near forest because he was very worried, he looked for the little frog hard. On the one hand the boy looked for into a tree. On the other hand his dog was seeing bees. When the boy was above rock a deer pushed him and he falled down in a clean lake, when he tried to leave the water he grabbed a truck his dog and John found his frog with his family. John took his frog with a smile and wave goodbye with his hand to return home.

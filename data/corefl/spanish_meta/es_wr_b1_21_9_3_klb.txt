@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_21_9_3_KLB
+Year data collection: 2019
+Placement test score (raw): 37 / 60
+Placement test score (%): 61.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Medicina
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 9
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 3
+Where the task was done: Outside classroom
+Resources used: 
+Text: Scary movie 2. 
+It is a comedy movie about five friends who suffered a traumatic episode and its hilarious consequences. Their main characters are Nancy, Buddy, John, Craigh and Brenda. They have to stay in a haunted house with their professor and a creepy assistant that hides a deep dark secret. Also, the movie have funny moments, scary scenes and sexy event between the teenagers. Slowly, each character dies under terrible conditions until Nancy is the only one alive. She has to find out who was the serial killer and find the way to stop it.

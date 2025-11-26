@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_19_12_14_AIMF
+Year data collection: 2017
+Placement test score (raw): 12 / 60
+Placement test score (%): 20
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Grado de Educación Primaria
+Year at university/school: Segundo curso
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2017
+Stay abroad (months): 1.3
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A1 (lower beginner)
+Proficiency (self-assessment): 2 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 30
+Where the task was done: Outside classroom
+Resources used: Monolingual dictionary
+Text: Charles Chaplis is a on famous person. He was wearing a suit and a cane. In this  video story, we can see him. He tries to get to rid of a baby, but it is impossible. 
+Charles Chaplis is hopeless to get rid of the baby. He tries  to put the baby in the cart of a one mother. He tries leave the baby on the floor but the police come and he picked up the baby again. More late, he tries to leave the baby in the hands of an older man. Finally, he reads a letter and stay with the enchanted baby.

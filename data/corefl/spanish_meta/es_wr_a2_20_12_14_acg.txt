@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_20_12_14_ACG
+Year data collection: 2019
+Placement test score (raw): 25 / 60
+Placement test score (%): 41.7
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad Complutense de Madrid
+Major: magisterio infantil
+Year at university/school: tercero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: Chaplin was walking on the street and people threw things outside. He saw a one baby was crying on the street.
+He dind' want a baby so he saw one mum with her baby, and put the baby that he found inside the baby buggy.
+But the mum didn’t want other baby, he neither, so found opportunities for to leave the baby away from him but he dind’t have lucky. Finally, he read a letter and stayed with the child.

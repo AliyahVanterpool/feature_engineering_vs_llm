@@ -1,0 +1,44 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_20_15_14_LCR
+Year data collection: 2019
+Placement test score (raw): 28 / 60
+Placement test score (%): 46.7
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad Complutense de Madrid
+Major: Educación Infantil
+Year at university/school: 3
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English), Spellchecker
+Text: Charles Chaplin is walking while smoking a cigarette. Suddenly someone throws trash and his cigarette falls, so light another. 
+Then he hears a baby crying so he picks it up and leaves it to a mother in her baby car, but since it's not his son, Charles Chaplin has to take it with him. 
+Faced with this situation, he tries to return it where he has found it but a police officer sees him so he has to take it back. 
+Take advantage of an oversight of a person who was walking down the street to stay with the baby and this man casually left in the car of the same mother. The woman meets with Charles and makes him take the baby again.
+Finally, Charles finds a note among the baby's clothes that says he is an orphan child that needs affection and it seems that he is willing to give it to him.

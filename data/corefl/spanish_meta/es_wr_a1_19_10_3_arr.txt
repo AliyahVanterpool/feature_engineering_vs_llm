@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_19_10_3_ARR
+Year data collection: 2019
+Placement test score (raw): 14 / 60
+Placement test score (%): 23.3
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: Segundo
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 9
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: A2 (upper beginner)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The film is based in the last yeras of the famous writer Miguel de Unamuno, just when military coup in Spain happen, is so interesting movie because you can see the horror that the civil war and the dictadure supose for the spanish people. The plot unfolds above all in Salamanca. We can observate how the protagonist changing his politic vision and  as he finally breaks with his feeling of helplessness.

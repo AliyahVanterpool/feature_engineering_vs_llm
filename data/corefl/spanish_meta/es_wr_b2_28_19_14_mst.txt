@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_28_19_14_MST
+Year data collection: 2017
+Placement test score (raw): 47 / 60
+Placement test score (%): 78.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 28
+School/University/Institution: UAH
+Major: Filología Inglesa
+Year at university/school: Doctorado
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 9
+Years studying English: 19
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England, Ireland
+Stay abroad (when): aged 15 (1 month Ireland), aged 18 (two weeks Ireland), aged 20 (one month UK), aged 21 (1 year)
+Stay abroad (months): 12
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.75 / 6
+Additional foreign language(s): German, Finnish
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: Charles Chaplin is in a poor neighbourhood. He finds an abandoned baby. At first, he thinks that the woman with the baby trolley has dropped him. He puts the baby in the trolley. The woman sees the baby and tells him that's not her baby. Chaplin takes the baby back, and tries to get rid of it in different ways without being caught by the police. But at the end, he finds a note that says that the baby is an orphan and decides to keep it.

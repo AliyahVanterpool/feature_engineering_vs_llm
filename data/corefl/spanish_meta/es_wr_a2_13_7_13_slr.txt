@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_13_7_13_SLR
+Year data collection: 2012
+Placement test score (raw): 51 / 120
+Placement test score (%): 42.5
+Proficiency: A2 (upper beginner)
+Sex: Male
+Age: 13
+School/University/Institution: IES Pedro Soto de Rojas
+Major: 
+Year at university/school: 2ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 7
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A1 (lower beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A1 (lower beginner)
+Proficiency (self-assessment): 1.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: This is the history of boy who find a beautiful frog. The boy had a dog too. One day he saw the frog and after that he go to bed. when he woke up the frog were not there. He and his dog try to find the frog. They went to a forest. They try to find the frog in the forest but they find a deer, and the deer were angry. The deer push to the boy and to the dog and they fall to a place. In this place there were many water and there were a trunk too. Then they look behind the trunk and they find the frog. But the frog find  an other frog and they were very happy in this place. Finally, the boy said  goodbye to the frog.

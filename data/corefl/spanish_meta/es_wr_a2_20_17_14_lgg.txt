@@ -1,0 +1,43 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_20_17_14_LGG
+Year data collection: 2019
+Placement test score (raw): 26 / 60
+Placement test score (%): 43.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad Complutense de Madrid
+Major: Magisterio Infantil
+Year at university/school: 3º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 17
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.5 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Outside classroom
+Resources used: Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: This video is a well-known video and it is black and white. It also belongs to the silent cinema.
+Charles Chaplin is a man. He doesn't speak. He is walking and dancing  on the street when he finds a baby ; this baby is alone. 
+Charles doesn't want the child so he leaves the child with a woman, in the street, with an old man... But he never gets it
+But finally he wants the child because he feels pain.

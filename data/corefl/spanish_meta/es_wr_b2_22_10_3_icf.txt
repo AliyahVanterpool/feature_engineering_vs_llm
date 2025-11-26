@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_22_10_3_ICF
+Year data collection: 2019
+Placement test score (raw): 44 / 60
+Placement test score (%): 73.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 22
+School/University/Institution: Universidad de Granada
+Major: Estudios ingleses
+Year at university/school: 4
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 12
+Years studying English: 10
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2017
+Stay abroad (months): 9
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A1 (lower beginner)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: A2 (upper beginner)
+Proficiency (self-assessment) writing: A1 (lower beginner)
+Proficiency (self-assessment): 1.5 / 6
+Additional foreign language(s): Italian
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 10
+Where the task was done: Inside classroom
+Resources used: 
+Text: One day, I woke up in the middle of nowhere, I could not remember how I got there. Suddenly, I heard a familiar voice. My friend was next to me trying to get up, then she helped me. We looked each other and started laughing. Only one minute was needed to start remembering everything that happened that night. We drank, we danced and we met each other...
+Yes, she became my friend that night but I still cannot remember why.

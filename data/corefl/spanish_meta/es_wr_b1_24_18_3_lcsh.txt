@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_24_18_3_LCSH
+Year data collection: 2019
+Placement test score (raw): 31 / 60
+Placement test score (%): 51.7
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 24
+School/University/Institution: Universidad de Granada
+Major: Filología Hispánica
+Year at university/school: 2 de Filologia hispánica
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: A2 (upper beginner)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The last film I have seen is called Maleficent. I went to the cinema because it was the Cinema Festival and the cinema ticket was cheaper than the rest of the days. Maleficent was an evil fairy who raised the child she cursed, Aurora. The film shows the other face of the traditional fairy tale about Sleeping Beauty. The film was amazing and I enjoyed the script and the performance of the actors, especially, Angelina Jolie.

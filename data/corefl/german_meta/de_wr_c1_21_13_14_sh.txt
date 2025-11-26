@@ -1,0 +1,41 @@
+Subcorpus: Learners
+Filename: DE_WR_C1_21_13_14_SH
+Year data collection: 2018
+Placement test score (raw): 50 / 60
+Placement test score (%): 83.3
+Proficiency: C1 (lower advanced)
+Sex: Male
+Age: 21
+School/University/Institution: Universität Bremen
+Major: English speaking cultures L.A
+Year at university/school: ESC, Politikwissenschaft
+L1: German
+Father's native language: German
+Mother's native language: Igbo
+Languages spoken at home: German
+Age of exposure to English: 5
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England
+Stay abroad (when): 2013
+Stay abroad (months): 1
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 6
+Where the task was done: Outside classroom
+Resources used: 
+Text: The short film "The kid- the baby", produced by Charlie Chaplin, deals with Charles accidently finds an abbonded baby next to some garbage containers. 
+During the narrative of the silent short film, Charlie unwillingly carries the child with him, but looks for every opportunity to get rid of the child. After many failed attempts to give the kid away, he tries to accept the little orphan and take care of him.

@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_18_13_13_MPS
+Year data collection: 2016
+Placement test score (raw): 58 / 120
+Placement test score (%): 48.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Filología (excepto Filología Inglesa)
+Year at university/school: 1UNI
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B1 (lower intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.25 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day, One day, a little girl and her dog observed a frog and after while they are sleeping, the frog escape for the window and the next morning they are worried and they decided to look for the frog. In fact, they went to the wood and they screamed a lot the name of the frog and after the girl looked for the trees... and the dog smelt all things, but the frog don't appear. Finally, they found the frog  when they across the river and it stayed in the water with the rest of frogs and the little girl and her dog understood that the frog wanted stay in the river and they returned to her house!

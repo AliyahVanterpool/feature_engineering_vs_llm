@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A1_14_6_13_SVP
+Year data collection: 2012
+Placement test score (raw): 29 / 120
+Placement test score (%): 24.2
+Proficiency: A1 (lower beginner)
+Sex: Female
+Age: 14
+School/University/Institution: IES San Juan de la Cruz (Úbeda)
+Major: 
+Year at university/school: 3ESO
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 6
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: A2 (upper beginner)
+Proficiency (self-assessment) reading: B1 (lower intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 2.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 13
+Task title: Frog
+Writing/audio details: written_offline_classroom
+Minutes taken to complete the task: 
+Where the task was done: 
+Resources used: 
+Text: One day,... One boy found a frog and the boy look at him. The boy slept and the frog jumped to the vase, the boy didn't see the frog and he look for him He went to the forest to find him and he climbed the tree and  a rock held with the branch, and a deer appeared and the boy fell to a water. His dog and he saw the frog in the water and he left him with his family and wave goodbye.

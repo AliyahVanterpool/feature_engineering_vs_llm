@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: DE_WR_C2_25_15_14_IF
+Year data collection: 2018
+Placement test score (raw): 57 / 60
+Placement test score (%): 95
+Proficiency: C2 (upper advanced)
+Sex: Female
+Age: 25
+School/University/Institution: Universität Bremen
+Major: English Speaking Cultures
+Year at university/school: 
+L1: German
+Father's native language: German
+Mother's native language: German
+Languages spoken at home: German
+Age of exposure to English: 10
+Years studying English: 15
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): 
+Proficiency (self-assessment) speaking: B1 (lower intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A1 (lower beginner)
+Proficiency (self-assessment) in additional language listening: A1 (lower beginner)
+Proficiency (self-assessment) in additional language reading: A1 (lower beginner)
+Proficiency (self-assessment) in additional language writing: A1 (lower beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 20
+Where the task was done: Outside classroom
+Resources used: 
+Text: A man finds a baby and tries to give it to somone else. For example he tries to give it to a mother with a carriage, but she always catches him and forces him to take the baby back.The other tries do not succed either as the people always give the baby back to him. In the end he takes the baby and finds a letter in the clothing of the baby, in which someone asks the finder of the baby to care for it. Therefore the man decides to care for the baby and takes it with him.

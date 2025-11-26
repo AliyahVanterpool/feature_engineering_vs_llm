@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_A2_21_18_3_AMO
+Year data collection: 2019
+Placement test score (raw): 23 / 60
+Placement test score (%): 38.3
+Proficiency: A2 (upper beginner)
+Sex: Female
+Age: 21
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: 4º
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 3
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2013
+Stay abroad (months): 1
+Language certificates (type and level): First Certificate in English
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): 
+Proficiency (self-assessment) in additional language speaking: 
+Proficiency (self-assessment) in additional language listening: 
+Proficiency (self-assessment) in additional language reading: 
+Proficiency (self-assessment) in additional language writing: 
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 15
+Where the task was done: Outside classroom
+Resources used: Background readings about the task topic (newspapers, internet, TV, etc.)
+Text: Once upon a Time in Hollywood', a Tarantino's film, is about an actor, Rick Dalton, that during the 60s is experiencing the convoluted changes of the cinematographic panorama. He is a very famous actor of Western television series but his career is threatened and he is recommended to participate in Italian Westerns (considered as less prestigious films for his career). His double, Cliff Booth that lives in a trailer with his pitbull is going to accompany him during many episodes of his life while at the same time he expects to find a cinematographic job since his wife's death.

@@ -1,0 +1,44 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_19_13_3_RGB
+Year data collection: 2019
+Placement test score (raw): 34 / 60
+Placement test score (%): 56.7
+Proficiency: B1 (lower intermediate)
+Sex: Male
+Age: 19
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 13
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): Preliminary (B1)
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: 
+Text: Few days ago I went to the cinema and I watched the famous film: "Joker". 
+It is about a man who was mistreated by his mother in his childhood and that's the main reason why he is now, in his adulthood quite a bit deranged. 
+He is working as a rr.pp for a brand whose boss is so bad with his employers. 
+Everyone laugh about him, and the actor is just tired of that and he went mad with everything and everyone.
+Finally, he discovered that killing people is one of the things that make him feel better and relaxed and he started a social revolution becoming a leader of crazy people.

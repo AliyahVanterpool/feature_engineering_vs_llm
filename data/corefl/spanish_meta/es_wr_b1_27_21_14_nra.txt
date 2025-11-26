@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_27_21_14_NRA
+Year data collection: 2020
+Placement test score (raw): 39 / 60
+Placement test score (%): 65
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 27
+School/University/Institution: Universidad de Granada
+Major: Grado en Estudios Ingleses
+Year at university/school: 
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 21
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): United Kingdom
+Stay abroad (when): 2017
+Stay abroad (months): 1.5
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: C1 (lower advanced)
+Proficiency (self-assessment): 5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: 
+Text: There is a man walking in the street. He seems to be a little bit clumsy. He suffers some tumbles. Then he dedices to smoke a cigarrete and meanwhile he realises that there is a baby knock down in the floor. He tries to find his mother but it is imposible. So, he tries to get rid of the baby but the police is always guarding him. Finally, he find a piece of paper between the baby's clothes. The baby is an orphan looking for a family. At the end of the video, the man seems to grow fond of the baby.

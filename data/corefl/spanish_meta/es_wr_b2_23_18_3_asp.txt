@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_23_18_3_ASP
+Year data collection: 2019
+Placement test score (raw): 41 / 60
+Placement test score (%): 68.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 23
+School/University/Institution: Auburn University
+Major: Hispanic Studies
+Year at university/school: Master
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 5
+Years studying English: 18
+Stay abroad in English speaking country (>= 1 month): Yes
+Stay abroad (where): England, USA
+Stay abroad (when): 2015
+Stay abroad (months): 23
+Language certificates (type and level): Advanced (C1)
+Proficiency (self-assessment) speaking: C2 (upper advanced)
+Proficiency (self-assessment) listening: C2 (upper advanced)
+Proficiency (self-assessment) reading: C2 (upper advanced)
+Proficiency (self-assessment) writing: C2 (upper advanced)
+Proficiency (self-assessment): 6 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 7
+Where the task was done: Outside classroom
+Resources used: 
+Text: The other day I watched the movie Terrifier. It is a 2016 horror movie in which the main character is a maniacal clown. During the movie, this clown kept scaring people that came on his way. Most of the time, the scene takes place in a house, where the clown looks for his victims in order to kill them. It is very convenient since it is based on a halloween night, so some characters are already wearing some costumes and the clown is not perceived as a maniacal in the beginning.

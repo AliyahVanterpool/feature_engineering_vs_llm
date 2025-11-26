@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B1_20_14_3_PTP
+Year data collection: 2019
+Placement test score (raw): 38 / 60
+Placement test score (%): 63.3
+Proficiency: B1 (lower intermediate)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad de Granada
+Major: Grado en Traducción e Interpretación
+Year at university/school: Tercero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 14
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): C1
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.5 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language listening: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language reading: B2 (upper intermediate)
+Proficiency (self-assessment) in additional language writing: B2 (upper intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: Bilingual dictionary (Spanish/English)
+Text: The last film I was was called 'Seventeen' and it tells the story of a young boy who was living in a juvie. He was so lonely most of the time until a SCPA lend some dogs to the juvie in order to teach them how to take care of someone. When a new family adopt the dog, he returned to be lonely so he decided to scape from the juvie in an essay of found the dog. Her brother finds out that he has scape so goes with him to find the dog. In the end they don't find him but they learn how to deal with adult problems.

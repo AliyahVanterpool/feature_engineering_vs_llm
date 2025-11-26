@@ -1,0 +1,42 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_20_12_3_NLLB
+Year data collection: 2019
+Placement test score (raw): 41 / 60
+Placement test score (%): 68.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 20
+School/University/Institution: Universidad de Granada
+Major: Estudios ingleses
+Year at university/school: 3
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 8
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): First certificate b2
+Proficiency (self-assessment) speaking: C1 (lower advanced)
+Proficiency (self-assessment) listening: C1 (lower advanced)
+Proficiency (self-assessment) reading: C1 (lower advanced)
+Proficiency (self-assessment) writing: B2 (upper intermediate)
+Proficiency (self-assessment): 4.75 / 6
+Additional foreign language(s): French
+Proficiency (self-assessment) in additional language speaking: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language listening: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language reading: B1 (lower intermediate)
+Proficiency (self-assessment) in additional language writing: B1 (lower intermediate)
+Medium: Written
+Task number: 3
+Task title: Film
+Writing/audio details: written_online
+Minutes taken to complete the task: 5
+Where the task was done: Outside classroom
+Resources used: 
+Text: The last film I have seen is "Hachiko". Actually i wasn't  interested un that types of films, but my boyfriend decided to play it. The film is the story of a dog, and a od man that found him in the train when he is about to go to work. He takes care of it while his wife is looking for a new family for the dog. When she realize how devoted is his husband with the dog, she decides to keep it. The dog has a really close relation with the old man, and he even learn by itself the way from home to train station, un order to go among with his partner all the morning, and then, at midday go again ti the train station to pick up him. 
+But one day, the old man doesn't come back. He suffers a heart attack, and he dies. The dog wait for him, and instead of the family try to bring him home, he comes back to wait for him. 
+The most suprising of that this story is real, and nowdays there is a monument of that dog in the train station.

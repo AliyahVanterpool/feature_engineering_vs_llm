@@ -1,0 +1,40 @@
+Subcorpus: Learners
+Filename: ES_WR_B2_18_12_14_KY
+Year data collection: 2020
+Placement test score (raw): 44 / 60
+Placement test score (%): 73.3
+Proficiency: B2 (upper intermediate)
+Sex: Female
+Age: 18
+School/University/Institution: Universidad de Granada
+Major: Estudios Ingleses
+Year at university/school: Primero
+L1: Spanish
+Father's native language: Spanish
+Mother's native language: Spanish
+Languages spoken at home: Spanish
+Age of exposure to English: 6
+Years studying English: 12
+Stay abroad in English speaking country (>= 1 month): No
+Stay abroad (where): 
+Stay abroad (when): 
+Stay abroad (months): 0
+Language certificates (type and level): B1 Cambridge
+Proficiency (self-assessment) speaking: B2 (upper intermediate)
+Proficiency (self-assessment) listening: B2 (upper intermediate)
+Proficiency (self-assessment) reading: B2 (upper intermediate)
+Proficiency (self-assessment) writing: B1 (lower intermediate)
+Proficiency (self-assessment): 3.75 / 6
+Additional foreign language(s): Japanese
+Proficiency (self-assessment) in additional language speaking: A2 (upper beginner)
+Proficiency (self-assessment) in additional language listening: A2 (upper beginner)
+Proficiency (self-assessment) in additional language reading: A2 (upper beginner)
+Proficiency (self-assessment) in additional language writing: A2 (upper beginner)
+Medium: Written
+Task number: 14
+Task title: Chaplin
+Writing/audio details: written_online
+Minutes taken to complete the task: 9
+Where the task was done: Outside classroom
+Resources used: 
+Text: In this video we can see how Chaplin has found a baby on the street and the events that take part in it. At first, he tries to find out who is the mother of the kid. But as he can't, Chaplin gives the child to a man who has found randomly in the city. That person is not interesting on taking care of the baby, therefore he gives him to a woman. This woman is angry and somehow found Chaplin, so she gave him back to him. In the last scene, we can see how Charles reflect on the life of the poor kid and finally he looks after him.
